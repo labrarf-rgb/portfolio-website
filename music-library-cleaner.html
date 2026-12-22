@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Library Cleaner | Ray Labra</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo" style="text-decoration:none;">Ray Labra</a>
+            <div class="header-actions">
+                <a href="projects.html" class="social-link" aria-label="Projects" title="Projects">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="3" width="7" height="7"></rect>
+                        <rect x="14" y="3" width="7" height="7"></rect>
+                        <rect x="3" y="14" width="7" height="7"></rect>
+                        <rect x="14" y="14" width="7" height="7"></rect>
+                    </svg>
+                </a>
+                <a href="https://www.linkedin.com/in/labrarf/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn Profile">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                        <rect x="2" y="9" width="4" height="12"></rect>
+                        <circle cx="4" cy="4" r="2"></circle>
+                    </svg>
+                </a>
+                <button id="theme-toggle" aria-label="Toggle dark mode">
+                <svg id="moon-icon" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg>
+                <svg id="sun-icon" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="5"></circle>
+                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- Project Header -->
+        <section class="section">
+            <a href="projects.html#android" class="back-link">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="19" y1="12" x2="5" y2="12"></line>
+                    <polyline points="12 19 5 12 12 5"></polyline>
+                </svg>
+                Back to projects
+            </a>
+
+            <span class="section-label">Android App</span>
+            <h1>Music Library Cleaner</h1>
+
+            <div class="project-meta">
+                <span class="project-tag">Utility</span>
+                <span class="project-tag">Android</span>
+                <span class="project-tag">Music</span>
+                <span class="project-tag">Kotlin</span>
+            </div>
+
+            <a href="testers.html?app=music-library-cleaner" class="btn btn-top">Request to test</a>
+
+            <p>My music library is about 116 GB, and it was a mess. The same song turned up twice under different names, one artist was split across several folders, and albums sat in places they didn't belong.</p>
+            <p>It was too big to copy somewhere else and fix there, so the cleaning had to happen on the phone, on the only copy. That shaped the whole product. Finding duplicates is useful, but if I couldn't trust the app with my files I'd never press the button.</p>
+
+            <div class="phone-shots">
+                <figure class="case-shot">
+                    <img src="images/music-library-cleaner/duplicates.webp" width="720" height="1600" alt="Two copies of the song Pier 9, one marked Keeping because it is higher quality and one marked Set Aside." loading="lazy">
+                    <figcaption>Which copy stays, and why.</figcaption>
+                </figure>
+                <figure class="case-shot">
+                    <img src="images/music-library-cleaner/folders.webp" width="720" height="1600" alt="A mixed Downloads folder with 25 songs by six artists, and where each will go." loading="lazy">
+                    <figcaption>A messy folder, sorted by its tags.</figcaption>
+                </figure>
+                <figure class="case-shot">
+                    <img src="images/music-library-cleaner/library.webp" width="720" height="1600" alt="The library summary, with 211 tracks and a count of each file format." loading="lazy">
+                    <figcaption>The library at a glance.</figcaption>
+                </figure>
+            </div>
+
+            <p class="shot-note">Screens show a generated sample library, not real music.</p>
+
+            <h2>Deciding what the app gets to decide</h2>
+
+            <p>The app finds duplicates in three ways: identical files, matching tags, and how the songs sound. Those aren't equally reliable, so it doesn't treat them the same. Only certain matches are selected for you. Likely ones are shown and left alone. A live version or a remix is never set aside unless you choose it, because it's often a different song you meant to keep.</p>
+            <p>Every suggestion says why, and you can play ten seconds of each copy before choosing. You see each move before it happens. Duplicates are set aside, not deleted, and a whole run can be undone.</p>
+
+            <h2>What came first, and what I left out</h2>
+
+            <p>Matching by sound was the most interesting part to build, and it was planned third. I moved it to fifth, behind preview, apply and undo.</p>
+            <p>The first version doesn't fix tags or look anything up online. Both would have been useful, but neither was the problem I had. It has no internet permission at all, which also makes the privacy question easy to answer.</p>
+
+            <h2>Then I used it on my own library</h2>
+
+            <p>By then it had passed every test on a made-up library full of awkward cases. The first time I let it move files on my own phone, it still turned up four problems, and none of them were about matching songs.</p>
+
+            <ul>
+                <li><strong>I couldn't find how to delete the duplicates.</strong> The button existed, called "Empty quarantine", further down a history page. It's now on the home screen and says what it does.</li>
+                <li><strong>I couldn't tell where files were going.</strong> Each move now shows From and To.</li>
+                <li><strong>Approving one at a time took forever.</strong> You can now approve in bulk, and it tells you what it's leaving out.</li>
+                <li><strong>A folder I expected to be sorted mostly stayed put.</strong> Nothing on screen explained it. Mixed folders now have their own card, with where each song is going and why.</li>
+            </ul>
+
+            <p>The app was already safe. These changes made that obvious to the person holding the phone.</p>
+
+            <p>Built in Kotlin, and it runs entirely on the phone.</p>
+        </section>
+
+        <!-- CTA -->
+        <section class="embed-section">
+            <span class="section-label">Internal Testing</span>
+            <h2>Try it on your phone</h2>
+            <p>Music Library Cleaner is in internal testing on Google Play. Send me the Google account you use on your phone and I'll add you, then email you the link to install it. It moves real files, so keep a backup of your music.</p>
+            <a href="testers.html?app=music-library-cleaner" class="btn">Request to test</a>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

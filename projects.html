@@ -50,12 +50,23 @@
 
         <section class="section">
             <span class="section-label">Work</span>
-            <h1>All Projects</h1>
-            <p>A full list of projects I've built, designed, or shipped.</p>
+            <h1>Projects</h1>
+            <p>Things I've built, designed, or shipped.</p>
 
+            <!-- Hidden without JavaScript, when the full list shows instead -->
+            <div class="project-filter" role="group" aria-label="Filter projects" hidden>
+                <button type="button" data-filter="all" aria-pressed="false">All projects</button>
+                <button type="button" data-filter="web" aria-pressed="false">Web apps</button>
+                <button type="button" data-filter="android" aria-pressed="false">Android apps</button>
+            </div>
+
+            <p class="filter-note" data-views="android" hidden>These are in internal testing on Google Play. Each page has a form to ask for a spot.</p>
+
+            <!-- data-views lists the filters an entry shows under. The two marked
+                 "android" only are the phone versions of projects already in All. -->
             <div class="project-list">
 
-                <div class="project-list-item">
+                <div class="project-list-item" data-views="all web">
                     <div class="project-meta">
                         <span class="project-tag">Prototype</span>
                         <span class="project-tag">Writing Tool</span>
@@ -73,7 +84,7 @@
                     </a>
                 </div>
 
-                <div class="project-list-item">
+                <div class="project-list-item" data-views="all web">
                     <div class="project-meta">
                         <span class="project-tag">Typing Practice</span>
                         <span class="project-tag">Web App</span>
@@ -91,7 +102,7 @@
                     </a>
                 </div>
 
-                <div class="project-list-item">
+                <div class="project-list-item" data-views="all web">
                     <div class="project-meta">
                         <span class="project-tag">Prototype</span>
                         <span class="project-tag">Planning Tool</span>
@@ -109,7 +120,7 @@
                     </a>
                 </div>
 
-                <div class="project-list-item">
+                <div class="project-list-item" data-views="all web">
                     <div class="project-meta">
                         <span class="project-tag">Product & Delivery</span>
                         <span class="project-tag">Cost Modeling</span>
@@ -127,7 +138,7 @@
                     </a>
                 </div>
 
-                <div class="project-list-item">
+                <div class="project-list-item" data-views="all web">
                     <div class="project-meta">
                         <span class="project-tag">Prototype</span>
                         <span class="project-tag">Nonprofit</span>
@@ -145,7 +156,7 @@
                     </a>
                 </div>
 
-                <div class="project-list-item">
+                <div class="project-list-item" data-views="all web">
                     <div class="project-meta">
                         <span class="project-tag">Customer Success</span>
                         <span class="project-tag">Dashboard</span>
@@ -163,7 +174,7 @@
                     </a>
                 </div>
 
-                <div class="project-list-item">
+                <div class="project-list-item" data-views="all web">
                     <div class="project-meta">
                         <span class="project-tag">Prototype</span>
                         <span class="project-tag">Books</span>
@@ -181,9 +192,7 @@
                     </a>
                 </div>
 
-            </div>
-
-                <div class="project-list-item">
+                <div class="project-list-item" data-views="all web">
                     <div class="project-meta">
                         <span class="project-tag">Prototype</span>
                         <span class="project-tag">Poetry</span>
@@ -201,7 +210,7 @@
                     </a>
                 </div>
 
-                <div class="project-list-item">
+                <div class="project-list-item" data-views="all web">
                     <div class="project-meta">
                         <span class="project-tag">Game</span>
                         <span class="project-tag">Web App</span>
@@ -209,7 +218,7 @@
                         <span class="project-tag">Android</span>
                     </div>
                     <h3>Twenty Q</h3>
-                    <p>You think of something, and it tries to guess what it is in twenty questions. It plays like a 90s electronic toy: you answer each question with its Yes, No, Sometimes or Unknown buttons. It runs fully offline from a hand-built knowledge base, and picks each question to narrow down the possibilities as fast as it can. Android app coming to Google Play.</p>
+                    <p>You think of something, and it tries to guess what it is in twenty questions. It plays like a 90s electronic toy: you answer each question with its Yes, No, Sometimes or Unknown buttons. It runs fully offline from a hand-built knowledge base, and picks each question to narrow down the possibilities as fast as it can. The Android version is in internal testing.</p>
                     <a href="twentyq.html" class="project-item-link">
                         View project
                         <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -218,9 +227,181 @@
                         </svg>
                     </a>
                 </div>
+
+                <div class="project-list-item" data-views="all android">
+                    <div class="project-meta">
+                        <span class="project-tag">Game</span>
+                        <span class="project-tag">Android</span>
+                        <span class="project-tag">Pixel Art</span>
+                        <span class="project-tag">Kotlin</span>
+                    </div>
+                    <h3>Flippy Fish</h3>
+                    <p>A one-tap underwater game, and an exercise in adding variety without making it any less fair.</p>
+                    <a href="flippy-fish.html" class="project-item-link">
+                        View project
+                        <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="project-list-item" data-views="all android">
+                    <div class="project-meta">
+                        <span class="project-tag">Game</span>
+                        <span class="project-tag">Android</span>
+                        <span class="project-tag">Pixel Art</span>
+                        <span class="project-tag">Kotlin</span>
+                    </div>
+                    <h3>Outpacer</h3>
+                    <p>An endless runner with four moves instead of two. Most of the work was teaching them without a tutorial you have to sit through.</p>
+                    <a href="outpacer.html" class="project-item-link">
+                        View project
+                        <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="project-list-item" data-views="all android">
+                    <div class="project-meta">
+                        <span class="project-tag">Music</span>
+                        <span class="project-tag">Android</span>
+                        <span class="project-tag">Reference Tool</span>
+                        <span class="project-tag">Kotlin</span>
+                    </div>
+                    <h3>Circle o' Fifths</h3>
+                    <p>A paper chord wheel for your phone. It can't be lined up wrong, and it plays the chords for you.</p>
+                    <a href="circle-o-fifths.html" class="project-item-link">
+                        View project
+                        <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="project-list-item" data-views="all android">
+                    <div class="project-meta">
+                        <span class="project-tag">Utility</span>
+                        <span class="project-tag">Android</span>
+                        <span class="project-tag">Music</span>
+                        <span class="project-tag">Kotlin</span>
+                    </div>
+                    <h3>Music Library Cleaner</h3>
+                    <p>Finds duplicate songs and sorts a messy collection without taking it off your phone. The hard part was making it safe enough to trust with the only copy.</p>
+                    <a href="music-library-cleaner.html" class="project-item-link">
+                        View project
+                        <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="project-list-item" data-views="all android">
+                    <div class="project-meta">
+                        <span class="project-tag">Productivity</span>
+                        <span class="project-tag">Android</span>
+                        <span class="project-tag">Offline</span>
+                        <span class="project-tag">Kotlin</span>
+                    </div>
+                    <h3>TDL</h3>
+                    <p>A to-do list that asks one question: now or later?</p>
+                    <a href="tdl.html" class="project-item-link">
+                        View project
+                        <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="project-list-item" data-views="all android">
+                    <div class="project-meta">
+                        <span class="project-tag">Game</span>
+                        <span class="project-tag">Android</span>
+                        <span class="project-tag">Word Puzzle</span>
+                        <span class="project-tag">Kotlin</span>
+                    </div>
+                    <h3>X-Word Puzzle</h3>
+                    <p>Crosswords made fresh on your phone, so there's no set of puzzles to run out of.</p>
+                    <a href="xword-puzzle.html" class="project-item-link">
+                        View project
+                        <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="project-list-item" data-views="android" hidden>
+                    <div class="project-meta">
+                        <span class="project-tag">Writing Tool</span>
+                        <span class="project-tag">Android</span>
+                        <span class="project-tag">Kotlin</span>
+                    </div>
+                    <h3>Estoria for Android</h3>
+                    <p>The phone companion to my story-mapping app, cut down to what you'd want to do away from the desk.</p>
+                    <a href="estoria.html#android" class="project-item-link">
+                        View project
+                        <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="project-list-item" data-views="android" hidden>
+                    <div class="project-meta">
+                        <span class="project-tag">Game</span>
+                        <span class="project-tag">Android</span>
+                        <span class="project-tag">Offline</span>
+                        <span class="project-tag">Kotlin</span>
+                    </div>
+                    <h3>Twenty Q for Android</h3>
+                    <p>The twenty questions guesser as a handheld toy, with no connection needed.</p>
+                    <a href="twentyq.html#android" class="project-item-link">
+                        View project
+                        <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </a>
+                </div>
+
+            </div>
         </section>
 
     </main>
+
+    <script>
+        // Filter by hash (#web, #android, #all) so a filtered view can be linked to.
+        // Opens on web apps to keep the page short.
+        (() => {
+            const bar = document.querySelector('.project-filter');
+            const buttons = bar.querySelectorAll('button');
+            const names = [...buttons].map(b => b.dataset.filter);
+            const show = () => {
+                const hash = location.hash.slice(1);
+                const view = names.includes(hash) ? hash : 'web';
+                buttons.forEach(b => b.setAttribute('aria-pressed', b.dataset.filter === view));
+                document.querySelectorAll('[data-views]').forEach(el => {
+                    el.hidden = !el.dataset.views.split(' ').includes(view);
+                });
+            };
+            bar.addEventListener('click', e => {
+                const b = e.target.closest('button');
+                if (!b) return;
+                history.replaceState(null, '', '#' + b.dataset.filter);
+                show();
+            });
+            window.addEventListener('hashchange', show);
+            bar.hidden = false;
+            show();
+        })();
+    </script>
 
     <script src="script.js"></script>
 </body>

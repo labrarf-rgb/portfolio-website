@@ -85,6 +85,8 @@ The embed page is tiny and identical across projects except for `<title>`, the
 | `customer-health-score.html` / `customer-health-score-app.html` | Case study + embed: Customer Health Score Dashboard |
 | `contact.html` | Standalone, self-contained contact form (served at `/contact`). Reusable in other webapps and Android WebViews. Not linked from site nav. |
 | `privacy.html` | Catch-all privacy policy, reusable by every current and future app and web app (served at `/privacy`). Deliberately names no app, so a new project can point at it with no edit. Standalone and self-contained, inline CSS, system fonts, no `styles.css` or `script.js`, so it loads cleanly in a bare tab or an Android WebView. Safe to paste into a Google Play listing. Not linked from site nav. The older per-app policies (`estoria/privacy.html`, `twentyq/privacy.html`) stay as they are, since their store listings already point at those URLs. |
+| `flippy-fish.html`, `outpacer.html`, `circle-o-fifths.html`, `music-library-cleaner.html`, `tdl.html`, `xword-puzzle.html` | Case studies: Android apps in Google Play internal testing. No live app to open, so the button is "Request to test" (see 5. "Android apps") |
+| `testers.html` | Tester request form, shared by every Android app. `testers.html?app=<slug>` arrives with that app ticked; people can pick several |
 | `styles.css` | Shared styles + design tokens |
 | `script.js` | Shared theme toggle + contact form |
 | `CNAME` | Custom domain (`www.labrarf.com`) |
@@ -273,6 +275,38 @@ IndexedDB. Served same-origin from `/ttepub/`, no wrapper. Its manifest `id` is
 names all start with `ttepub`, so it shares the origin without touching
 Estoria's or Twenty Q's.
 
+### Android apps (2026-12-22)
+
+`projects.html` has a filter: All projects, Web apps, Android apps. It opens on Web
+apps to keep the page short, and `#web`, `#android` and `#all` link to a view.
+Each entry's `data-views` lists the filters it shows under. Estoria and Twenty Q
+have a second, Android-only entry (`data-views="android" hidden`) that links to
+the Android section of their page, so they are not listed twice under All.
+Without JavaScript the filter is hidden and the full list shows.
+
+The apps are in internal testing on Google Play, so there is no public link.
+Each case study has three phone screenshots and two "Request to test" buttons to
+`testers.html?app=<slug>`, in place of "Open app".
+
+- **Write these as product stories.** Lead with the problem, then the choices:
+  what was cut, what was traded away, what using it showed. Let each page take
+  the shape of its own story. The stack gets one line at the end. Only use
+  decisions found in the project's notes, and never invent users or numbers.
+- **Estoria and Twenty Q** also have Android versions. Those are an `#android`
+  section on the existing page, not a separate page.
+- **Screenshots** go in `images/<slug>/` as WebP at 720px wide, inside a
+  `.phone-shots` block (three across, a swipeable row on phones). Lossless for
+  pixel art. Sample content only.
+- **The form** posts to the same Formspree form as the contact form, with the
+  app in the subject line. Nothing is automatic after that: Ray adds the email to
+  the app's tester list in Play Console and sends the opt-in link. Internal
+  testing holds up to 100 testers per app.
+- **Source repos are private**, so the case studies do not link to code.
+- **To add an app:** copy a case study, add a `.project-list-item` with
+  `data-views="all android"` on `projects.html`, and add a checkbox with its `data-slug` in `testers.html`.
+- **When an app goes public,** swap its buttons for the Play Store link and
+  remove it from the form.
+
 ## 6. Formatting and voice conventions (how Ray likes it)
 
 - **No em dashes. Ever.** Hard rule across all copy. Use commas, colons,
@@ -357,7 +391,20 @@ does not show, hard refresh (Cmd+Shift+R) or wait for the CDN to flush.
 | `poem-type` | Poem Type | https://www.labrarf.com/poem-type/ (same-origin copy, the only live URL; shares the private `labrarf-rgb/online-quiz` source repo with Reader Type) | No |
 | `twentyq` | Twenty Q | https://www.labrarf.com/twentyq/ (same-origin copy, the only live URL; source repo `labrarf-rgb/twentyq`; privacy policy at https://www.labrarf.com/twentyq/privacy.html, also used by the Android app's Play listing) | No |
 
-All nine appear on `projects.html`. Featured on the home page is currently
+Android apps, under the Android apps filter on `projects.html`, none featured:
+
+| Slug | Title |
+| --- | --- |
+| `flippy-fish` | Flippy Fish |
+| `outpacer` | Outpacer |
+| `circle-o-fifths` | Circle o' Fifths |
+| `music-library-cleaner` | Music Library Cleaner |
+| `tdl` | TDL |
+| `xword-puzzle` | X-Word Puzzle |
+| `estoria` (`#android`) | Estoria for Android |
+| `twentyq` (`#android`) | Twenty Q for Android |
+
+All nine web projects appear on `projects.html`. Featured on the home page is currently
 Estoria and UnifyCRM only. TTePub sits immediately after Estoria, at Ray's
 request (2026-11-26), and its registry row follows Estoria's to match. Reader Type and Poem Type sit last as a pair, in that
 order, and Twenty Q now sits after them as the very last item, at Ray's request
@@ -788,3 +835,17 @@ Newest entries at the bottom.
   (dark), and the library under the Sunny day scene. They sit in
   `figure.case-shot`, a new block in `styles.css` (hairline border, 2px radius,
   muted caption). Nothing else on the site uses it, so no other page changed.
+
+### 2026-12-22 - Added the Android apps and a tester request form
+
+- **Six new case studies** (Flippy Fish, Outpacer, Circle o' Fifths, Music
+  Library Cleaner, TDL, X-Word Puzzle), and an Android section on the Estoria and
+  Twenty Q pages. See section 5, "Android apps".
+- **New `testers.html`**, one form for every app.
+- **`privacy.html`** now says a tester request also puts the email address on
+  that app's Google Play tester list. It still names no app.
+- **`styles.css`** gained `.phone-shots`, `.shot-note`, `.text-link`,
+  `.embed-section-tight`, and form styles for `select`, hints and status text.
+- **Projects page** gained the All projects / Web apps / Android apps filter.
+- **Case studies rewritten** around product decisions instead of how the apps
+  were built.

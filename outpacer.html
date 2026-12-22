@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Outpacer | Ray Labra</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo" style="text-decoration:none;">Ray Labra</a>
+            <div class="header-actions">
+                <a href="projects.html" class="social-link" aria-label="Projects" title="Projects">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="3" width="7" height="7"></rect>
+                        <rect x="14" y="3" width="7" height="7"></rect>
+                        <rect x="3" y="14" width="7" height="7"></rect>
+                        <rect x="14" y="14" width="7" height="7"></rect>
+                    </svg>
+                </a>
+                <a href="https://www.linkedin.com/in/labrarf/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn Profile">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                        <rect x="2" y="9" width="4" height="12"></rect>
+                        <circle cx="4" cy="4" r="2"></circle>
+                    </svg>
+                </a>
+                <button id="theme-toggle" aria-label="Toggle dark mode">
+                <svg id="moon-icon" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg>
+                <svg id="sun-icon" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="5"></circle>
+                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- Project Header -->
+        <section class="section">
+            <a href="projects.html#android" class="back-link">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="19" y1="12" x2="5" y2="12"></line>
+                    <polyline points="12 19 5 12 12 5"></polyline>
+                </svg>
+                Back to projects
+            </a>
+
+            <span class="section-label">Android App</span>
+            <h1>Outpacer</h1>
+
+            <div class="project-meta">
+                <span class="project-tag">Game</span>
+                <span class="project-tag">Android</span>
+                <span class="project-tag">Pixel Art</span>
+                <span class="project-tag">Kotlin</span>
+            </div>
+
+            <a href="testers.html?app=outpacer" class="btn btn-top">Request to test</a>
+
+            <p>Outpacer is an endless runner drawn in black, white and gray pixels. A little man runs, things get in his way, and you swipe him past them.</p>
+            <p>It started with the Chrome dino game, which needs no explaining: you jump, you duck. I wanted more to do than that, so Outpacer has four moves. You can also dash and slow down. That made it a better game and gave it a problem the dino never had. Four moves have to be taught, and nobody opens a runner to read instructions.</p>
+
+            <div class="phone-shots">
+                <figure class="case-shot">
+                    <img src="images/outpacer/title.webp" width="720" height="1600" alt="The Outpacer title over a runner crossing a plain with a single tree." loading="lazy">
+                    <figcaption>The runner sets off behind the title.</figcaption>
+                </figure>
+                <figure class="case-shot">
+                    <img src="images/outpacer/jump.webp" width="720" height="1600" alt="The runner in mid jump in front of a city skyline, with a cactus ahead and a Swipe Up hint." loading="lazy">
+                    <figcaption>First time you meet a cactus, it tells you the move.</figcaption>
+                </figure>
+                <figure class="case-shot">
+                    <img src="images/outpacer/game-over.webp" width="720" height="1600" alt="The game over screen reads Timberrr, with a tip to swipe up to jump over the cactus and a score of 453." loading="lazy">
+                    <figcaption>Lose, and you get a tip for next time.</figcaption>
+                </figure>
+            </div>
+
+            <h2>Teaching without a lesson</h2>
+
+            <p>The game teaches each move when you need it, then stops. Meet an obstacle for the first time ever and the words tell you what to do. After that you get a small arrow once per run, as a reminder. If you lose anyway, the last screen tells you what would have worked.</p>
+            <p>There is a short intro too, but it plays over the runner already running, one tap skips it, and you can turn it off for good.</p>
+
+            <h2>Making a loss feel like your fault</h2>
+
+            <p>People forgive a hard game faster than an unfair one. Testing turned up deaths that made no sense. One hazard was drawn high in the sky while it was hitting you on the ground. Gaps in the road were nearly the same color as the road. Neither needed new rules, only a drawing that told the truth.</p>
+            <p>The dragon, late in the game, was the hardest version of this. I tried marking the danger zone on screen and didn't like it. Instead each attack got its own wind-up that you can learn to read, and the dragon gives you a moment to answer before it strikes.</p>
+
+            <h2>For players who are struggling</h2>
+
+            <p>If you keep losing early, the game offers an easier mode with five lives. It's offered, not switched on for you, so the choice stays with the player. You can also change the running speed at any time.</p>
+
+            <h2>A lesson in naming</h2>
+
+            <p>This was called Run Run until I found out the name was taken. The next favorite was taken too. I now check that a name is free before I get attached to it.</p>
+
+            <p>Built in Kotlin, with no game engine.</p>
+        </section>
+
+        <!-- CTA -->
+        <section class="embed-section">
+            <span class="section-label">Internal Testing</span>
+            <h2>Try it on your phone</h2>
+            <p>Outpacer is in internal testing on Google Play. Send me the Google account you use on your phone and I'll add you, then email you the link to install it.</p>
+            <a href="testers.html?app=outpacer" class="btn">Request to test</a>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

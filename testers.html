@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Request to test | Ray Labra</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo" style="text-decoration:none;">Ray Labra</a>
+            <div class="header-actions">
+                <a href="projects.html" class="social-link" aria-label="Projects" title="Projects">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="3" width="7" height="7"></rect>
+                        <rect x="14" y="3" width="7" height="7"></rect>
+                        <rect x="3" y="14" width="7" height="7"></rect>
+                        <rect x="14" y="14" width="7" height="7"></rect>
+                    </svg>
+                </a>
+                <a href="https://www.linkedin.com/in/labrarf/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn Profile">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                        <rect x="2" y="9" width="4" height="12"></rect>
+                        <circle cx="4" cy="4" r="2"></circle>
+                    </svg>
+                </a>
+                <button id="theme-toggle" aria-label="Toggle dark mode">
+                <svg id="moon-icon" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg>
+                <svg id="sun-icon" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="5"></circle>
+                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- Project Header -->
+        <section class="section">
+            <a href="projects.html#android" class="back-link">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="19" y1="12" x2="5" y2="12"></line>
+                    <polyline points="12 19 5 12 12 5"></polyline>
+                </svg>
+                Back to projects
+            </a>
+
+            <span class="section-label">Internal Testing</span>
+            <h1>Request to test</h1>
+
+            <div id="tester-intro">
+                <p>My Android apps are in internal testing on Google Play, which means I add each tester by hand. Tell me which ones you'd like to try, and I'll email you the install links once you're on the list.</p>
+            </div>
+
+            <form id="tester-form" action="https://formspree.io/f/mlgvpwqy" method="POST">
+                <input type="hidden" name="_subject" id="tester-subject" value="Android tester request">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required autocomplete="name">
+                </div>
+                <div class="form-group">
+                    <label for="email">Google account email</label>
+                    <input type="email" id="email" name="email" required autocomplete="email" aria-describedby="email-hint">
+                    <p class="form-hint" id="email-hint">Use the one you're signed in to Google Play with. The link won't work for a different account.</p>
+                </div>
+                <fieldset class="form-group check-group" aria-describedby="apps-error">
+                    <legend>Apps (choose one or more)</legend>
+                    <div class="check-grid">
+                        <label class="check">
+                            <input type="checkbox" name="apps" value="Circle o&#x27; Fifths" data-slug="circle-o-fifths">
+                            <span>Circle o' Fifths</span>
+                        </label>
+                        <label class="check">
+                            <input type="checkbox" name="apps" value="Estoria" data-slug="estoria">
+                            <span>Estoria</span>
+                        </label>
+                        <label class="check">
+                            <input type="checkbox" name="apps" value="Flippy Fish" data-slug="flippy-fish">
+                            <span>Flippy Fish</span>
+                        </label>
+                        <label class="check">
+                            <input type="checkbox" name="apps" value="Music Library Cleaner" data-slug="music-library-cleaner">
+                            <span>Music Library Cleaner</span>
+                        </label>
+                        <label class="check">
+                            <input type="checkbox" name="apps" value="Outpacer" data-slug="outpacer">
+                            <span>Outpacer</span>
+                        </label>
+                        <label class="check">
+                            <input type="checkbox" name="apps" value="TDL" data-slug="tdl">
+                            <span>TDL</span>
+                        </label>
+                        <label class="check">
+                            <input type="checkbox" name="apps" value="Twenty Q" data-slug="twentyq">
+                            <span>Twenty Q</span>
+                        </label>
+                        <label class="check">
+                            <input type="checkbox" name="apps" value="X-Word Puzzle" data-slug="xword-puzzle">
+                            <span>X-Word Puzzle</span>
+                        </label>
+                    </div>
+                    <p class="form-error" id="apps-error" role="alert"></p>
+                </fieldset>
+                <div class="form-group">
+                    <label for="message">Anything else? (optional)</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Your phone model, for example"></textarea>
+                </div>
+                <div class="hp" aria-hidden="true">
+                    <label for="company">Company (leave blank)</label>
+                    <input type="text" id="company" name="_gotcha" tabindex="-1" autocomplete="off">
+                </div>
+                <p class="form-hint">I'll use your email to add you as a tester and to write to you about it. More in the <a href="privacy.html" class="text-link">privacy policy</a>.</p>
+                <button type="submit" class="btn" id="tester-submit">Send request</button>
+                <p class="form-status" id="tester-status" role="status" aria-live="polite"></p>
+            </form>
+
+            <div id="tester-done" tabindex="-1" hidden>
+                <h2>Request sent</h2>
+                <p>Thanks. I'll add you as a tester and email you a link for each app you picked. I do this by hand, so it may take a little while.</p>
+                <a href="projects.html#android" class="btn">Back to projects</a>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+        (function () {
+            var form = document.getElementById('tester-form');
+            var boxes = Array.prototype.slice.call(form.querySelectorAll('input[name="apps"]'));
+            var appsError = document.getElementById('apps-error');
+            var status = document.getElementById('tester-status');
+            var button = document.getElementById('tester-submit');
+            var done = document.getElementById('tester-done');
+
+            // testers.html?app=<slug> arrives with that app already ticked
+            var slug = new URLSearchParams(location.search).get('app');
+            boxes.forEach(function (box) {
+                if (slug && box.dataset.slug === slug) box.checked = true;
+                box.addEventListener('change', function () { appsError.textContent = ''; });
+            });
+
+            form.addEventListener('submit', function (e) {
+                e.preventDefault();
+                if (form.elements['_gotcha'].value) return;
+                var apps = boxes.filter(function (b) { return b.checked; })
+                    .map(function (b) { return b.value; }).join(', ');
+                // "required" on a checkbox means that one box, so check the group here
+                if (!apps) {
+                    appsError.textContent = 'Choose at least one app.';
+                    boxes[0].focus();
+                    return;
+                }
+                document.getElementById('tester-subject').value = 'Android tester request: ' + apps;
+                // One readable line in the email instead of a repeated field
+                var data = new FormData(form);
+                data.delete('apps');
+                data.append('apps', apps);
+                button.disabled = true;
+                status.textContent = 'Sending...';
+                fetch(form.action, {
+                    method: 'POST',
+                    body: data,
+                    headers: { 'Accept': 'application/json' }
+                }).then(function (response) {
+                    if (!response.ok) throw new Error('not sent');
+                    form.hidden = true;
+                    document.getElementById('tester-intro').hidden = true;
+                    done.hidden = false;
+                    done.focus();
+                }).catch(function () {
+                    status.textContent = "That didn't send. Check your connection and try again.";
+                }).finally(function () {
+                    button.disabled = false;
+                });
+            });
+        })();
+    </script>
+</body>
+</html>

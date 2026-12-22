@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TDL | Ray Labra</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo" style="text-decoration:none;">Ray Labra</a>
+            <div class="header-actions">
+                <a href="projects.html" class="social-link" aria-label="Projects" title="Projects">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="3" width="7" height="7"></rect>
+                        <rect x="14" y="3" width="7" height="7"></rect>
+                        <rect x="3" y="14" width="7" height="7"></rect>
+                        <rect x="14" y="14" width="7" height="7"></rect>
+                    </svg>
+                </a>
+                <a href="https://www.linkedin.com/in/labrarf/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn Profile">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                        <rect x="2" y="9" width="4" height="12"></rect>
+                        <circle cx="4" cy="4" r="2"></circle>
+                    </svg>
+                </a>
+                <button id="theme-toggle" aria-label="Toggle dark mode">
+                <svg id="moon-icon" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg>
+                <svg id="sun-icon" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="5"></circle>
+                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- Project Header -->
+        <section class="section">
+            <a href="projects.html#android" class="back-link">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="19" y1="12" x2="5" y2="12"></line>
+                    <polyline points="12 19 5 12 12 5"></polyline>
+                </svg>
+                Back to projects
+            </a>
+
+            <span class="section-label">Android App</span>
+            <h1>TDL</h1>
+
+            <div class="project-meta">
+                <span class="project-tag">Productivity</span>
+                <span class="project-tag">Android</span>
+                <span class="project-tag">Offline</span>
+                <span class="project-tag">Kotlin</span>
+            </div>
+
+            <a href="testers.html?app=tdl" class="btn btn-top">Request to test</a>
+
+            <p>TDL is a to-do list with one question in it: now or later?</p>
+            <p>A lot of to-do apps give you projects, priorities, labels and dates, and then you have a second job looking after the list. I wanted to see how little a list could ask of you and still be worth opening.</p>
+
+            <div class="phone-shots">
+                <figure class="case-shot">
+                    <img src="images/tdl/list.webp" width="720" height="1600" alt="The Do tab in the Paper theme with four tasks, one of them a checklist." loading="lazy">
+                    <figcaption>The Paper theme.</figcaption>
+                </figure>
+                <figure class="case-shot">
+                    <img src="images/tdl/checklist.webp" width="720" height="1600" alt="Adding a task called Pack for the weekend, set up as a checklist with two items." loading="lazy">
+                    <figcaption>Any task can be a checklist.</figcaption>
+                </figure>
+                <figure class="case-shot">
+                    <img src="images/tdl/yellowpad.webp" width="720" height="1600" alt="The same list in the Yellowpad theme, on ruled yellow paper." loading="lazy">
+                    <figcaption>The Yellowpad theme.</figcaption>
+                </figure>
+            </div>
+
+            <h2>Why there's a Later</h2>
+
+            <p>One long list has a familiar problem. The things you can't get to today sit next to the things you can, and the whole list starts to feel like something you're failing at. So there are two places for open tasks, Do and Do Later, and a swipe moves a task between them. Swipe the other way and it's done.</p>
+            <p>There are no due dates or reminders, on purpose. A date on everything is how a short list turns into a system.</p>
+            <p>Cancelled is kept separate from done. Deciding not to do something is a real outcome, and it shouldn't have to pretend to be finished.</p>
+
+            <h2>Where I did add something</h2>
+
+            <p>Some tasks are really several, like packing for a trip, so any task can become a checklist and show how much of it is finished.</p>
+            <p>The other addition is the yellow legal pad, which is there because I like it. It also taught me something about settings. Theme and light or dark began as one choice, which meant you couldn't have the yellow pad in light while your phone was in dark. They looked like one decision to me and were two to anyone using it, so I split them.</p>
+
+            <p>TDL is the oldest app here. The first working version was in May 2025. Built in Kotlin, with everything stored on the phone and no account to make.</p>
+        </section>
+
+        <!-- CTA -->
+        <section class="embed-section">
+            <span class="section-label">Internal Testing</span>
+            <h2>Try it on your phone</h2>
+            <p>TDL is in internal testing on Google Play. Send me the Google account you use on your phone and I'll add you, then email you the link to install it.</p>
+            <a href="testers.html?app=tdl" class="btn">Request to test</a>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

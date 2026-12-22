@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Circle o' Fifths | Ray Labra</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo" style="text-decoration:none;">Ray Labra</a>
+            <div class="header-actions">
+                <a href="projects.html" class="social-link" aria-label="Projects" title="Projects">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="3" width="7" height="7"></rect>
+                        <rect x="14" y="3" width="7" height="7"></rect>
+                        <rect x="3" y="14" width="7" height="7"></rect>
+                        <rect x="14" y="14" width="7" height="7"></rect>
+                    </svg>
+                </a>
+                <a href="https://www.linkedin.com/in/labrarf/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn Profile">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                        <rect x="2" y="9" width="4" height="12"></rect>
+                        <circle cx="4" cy="4" r="2"></circle>
+                    </svg>
+                </a>
+                <button id="theme-toggle" aria-label="Toggle dark mode">
+                <svg id="moon-icon" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg>
+                <svg id="sun-icon" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="5"></circle>
+                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- Project Header -->
+        <section class="section">
+            <a href="projects.html#android" class="back-link">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="19" y1="12" x2="5" y2="12"></line>
+                    <polyline points="12 19 5 12 12 5"></polyline>
+                </svg>
+                Back to projects
+            </a>
+
+            <span class="section-label">Android App</span>
+            <h1>Circle o' Fifths</h1>
+
+            <div class="project-meta">
+                <span class="project-tag">Music</span>
+                <span class="project-tag">Android</span>
+                <span class="project-tag">Reference Tool</span>
+                <span class="project-tag">Kotlin</span>
+            </div>
+
+            <a href="testers.html?app=circle-o-fifths" class="btn btn-top">Request to test</a>
+
+            <p>A circle of fifths shows which chords belong together in a key. The paper version is a wheel: turn it to your key, and a window frames the seven chords you can use. It's quick, and it needs no explaining once you've turned it.</p>
+            <p>I wanted that on my phone without losing what makes the paper one good. So the wheel is still the whole app. The phone only gets to add what paper can't do.</p>
+
+            <div class="phone-shots">
+                <figure class="case-shot">
+                    <img src="images/circle-o-fifths/d-major.webp" width="720" height="1600" alt="The dial turned to D major, with the window framing its seven chords and A major selected below." loading="lazy">
+                    <figcaption>D major, with its V chord playing.</figcaption>
+                </figure>
+                <figure class="case-shot">
+                    <img src="images/circle-o-fifths/c-major.webp" width="720" height="1600" alt="The dial at C major, no sharps or flats." loading="lazy">
+                    <figcaption>C major, where it starts.</figcaption>
+                </figure>
+                <figure class="case-shot">
+                    <img src="images/circle-o-fifths/dark.webp" width="720" height="1600" alt="The same dial in the dark theme." loading="lazy">
+                    <figcaption>The dark theme.</figcaption>
+                </figure>
+            </div>
+
+            <h2>What the phone adds</h2>
+
+            <p>Tap a chord and you hear it, with its notes named underneath. That is the main reason for this to be an app at all.</p>
+            <p>It also can't be set wrong. On a wheel with separate rings you can line up a pair that doesn't belong together. I considered letting the rings turn on their own, and locked them instead. You lose a bit of play and gain an answer you never have to double check.</p>
+            <p>The note names follow the key as well. In D major the seventh chord reads C♯ and not D♭, because that's how you'd write it. It's a small thing, but a reference that gets the small things wrong isn't one you go back to.</p>
+
+            <h2>It worked, until I used it</h2>
+
+            <p>The first version passed its tests, and then some chords crackled on my own phone's speaker. The same chords were clean over Bluetooth, so the sound was fine and the speaker couldn't handle the low notes.</p>
+            <p>The first fix that stopped the crackle moved everything up an octave. It solved the problem as written and sounded thin and whistly, so I dropped it. Now headphones get the full chord with a bass note, and the phone speaker gets its own lighter version.</p>
+
+            <p>Built in Kotlin. The chords are generated on the phone, so there are no recordings in the app.</p>
+        </section>
+
+        <!-- CTA -->
+        <section class="embed-section">
+            <span class="section-label">Internal Testing</span>
+            <h2>Try it on your phone</h2>
+            <p>Circle o' Fifths is in internal testing on Google Play. Send me the Google account you use on your phone and I'll add you, then email you the link to install it.</p>
+            <a href="testers.html?app=circle-o-fifths" class="btn">Request to test</a>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

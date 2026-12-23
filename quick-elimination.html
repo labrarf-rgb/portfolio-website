@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quick Elimination | Ray Labra</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo" style="text-decoration:none;">Ray Labra</a>
+            <div class="header-actions">
+                <a href="projects.html" class="social-link" aria-label="Projects" title="Projects">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="3" width="7" height="7"></rect>
+                        <rect x="14" y="3" width="7" height="7"></rect>
+                        <rect x="3" y="14" width="7" height="7"></rect>
+                        <rect x="14" y="14" width="7" height="7"></rect>
+                    </svg>
+                </a>
+                <a href="https://www.linkedin.com/in/labrarf/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn Profile">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                        <rect x="2" y="9" width="4" height="12"></rect>
+                        <circle cx="4" cy="4" r="2"></circle>
+                    </svg>
+                </a>
+                <button id="theme-toggle" aria-label="Toggle dark mode">
+                <svg id="moon-icon" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg>
+                <svg id="sun-icon" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="5"></circle>
+                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- Project Header -->
+        <section class="section">
+            <a href="index.html" class="back-link">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="19" y1="12" x2="5" y2="12"></line>
+                    <polyline points="12 19 5 12 12 5"></polyline>
+                </svg>
+                Back to portfolio
+            </a>
+
+            <span class="section-label">Featured Project</span>
+            <h1>Quick Elimination</h1>
+
+            <div class="project-meta">
+                <span class="project-tag">Card Game</span>
+                <span class="project-tag">Web App</span>
+                <span class="project-tag">Offline</span>
+                <span class="project-tag">React</span>
+            </div>
+
+            <a href="/quick-elimination/" target="_blank" class="btn btn-top">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+                Open app
+            </a>
+
+            <p>I wanted a quick way to knock people out until there's a winner, and I wanted it to be fun. So I came up with a card game. Use it to decide who takes home a prize, or bring it out on game night.</p>
+            <p>On your turn you draw one card. If its rank has already come up, you're out. Suits don't matter, and the last one standing wins.</p>
+            <p>All you need to play is a regular deck of cards. I thought it'd be fun to create a digital version you can run on your computer or your phone, so I made one. It takes 2 to 10 players, all sharing one device.</p>
+
+            <figure class="case-shot">
+                <img src="images/quick-elimination/turn.webp" width="1600" height="1000" alt="A five player game in the Lightning round theme. A banner reads Sam's turn, one player is crossed out, seven of the thirteen ranks are marked as used, and the remaining deck is fanned face down." loading="lazy">
+                <figcaption>Sam to draw. Seven ranks are gone, and the whole deck that's left is on the table.</figcaption>
+            </figure>
+
+            <h2>Rules before screens</h2>
+            <p>I settled the rules in writing before anything was built. Everyone draws for turn order, high card first, and ties draw again. A used rank stays used for the whole game. If you draw the 13th new one, you win on the spot.</p>
+            <p>Mockups came next, ahead of any code. From the first round I kept Warm paper and dropped the rest, including a card table look that was too close to another project. The second round added Solitaire and Lightning round.</p>
+
+            <h2>You pick the card</h2>
+            <p>The first version had a Draw button. I replaced it with a fanned-out deck, because choosing your own card is the point of a physical game. Each card in the fan is a real card in the shuffled deck, and you get the one you touch.</p>
+
+            <h2>Making everyone wait</h2>
+            <p>Then I added suspense. The card comes closer, shakes, and only then flips. The shake lasts a random length of time, so nobody can read the result from the timing. When the order draw reveal felt too fast and abrupt, I slowed it down.</p>
+            <p>The pick counts the moment you make it. Refresh the page mid-shake and you get the same card.</p>
+
+            <figure class="case-shot">
+                <img src="images/quick-elimination/out.webp" width="1600" height="1000" alt="The knockout screen. Two sixes sit side by side, labelled Drawn earlier and Just drawn, above the words Out! and Mina is out." loading="lazy">
+                <figcaption>A knockout puts the earlier card right next to yours.</figcaption>
+            </figure>
+
+            <h2>Three looks, one game</h2>
+            <p>I couldn't pick just one look, so all three became themes. Switch whenever you like, even mid-game.</p>
+
+            <div class="phone-shots">
+                <figure class="case-shot">
+                    <img src="images/quick-elimination/theme-lightning.webp" width="720" height="1558" alt="Sam's turn on a phone in the Lightning round theme: dark purple with a yellow highlight on the current player and a rank board." loading="lazy">
+                    <figcaption>Lightning round, the default.</figcaption>
+                </figure>
+                <figure class="case-shot">
+                    <img src="images/quick-elimination/theme-solitaire.webp" width="720" height="1558" alt="The same turn in the Solitaire theme: a blue table with used ranks shown as playing cards and each player's cards laid out under their name." loading="lazy">
+                    <figcaption>Solitaire.</figcaption>
+                </figure>
+                <figure class="case-shot">
+                    <img src="images/quick-elimination/theme-paper.webp" width="720" height="1558" alt="The same turn in the Warm paper theme: cream background, serif type, a plain list of players and used ranks struck through." loading="lazy">
+                    <figcaption>Warm paper.</figcaption>
+                </figure>
+            </div>
+
+            <p>It works offline after your first visit, and nothing leaves your device. Built with React and TypeScript.</p>
+        </section>
+
+        <!-- CTA -->
+        <section class="embed-section">
+            <span class="section-label">Live Demo</span>
+            <h2>Try it yourself</h2>
+            <p>Got a prize to give away, or a game night coming up? Type in everyone's names and pass the device around.</p>
+            <a href="/quick-elimination/" target="_blank" class="btn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+                Open app
+            </a>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

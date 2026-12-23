@@ -570,6 +570,8 @@
                 document.querySelectorAll('[data-views]').forEach(el => {
                     el.hidden = !el.dataset.views.split(' ').includes(view);
                 });
+                // Remembered for this tab so "Back to projects" returns here (script.js)
+                try { sessionStorage.setItem('projects-view', view); } catch {}
             };
             bar.addEventListener('click', e => {
                 const b = e.target.closest('button');
@@ -578,6 +580,7 @@
                 show();
             });
             window.addEventListener('hashchange', show);
+            window.addEventListener('pageshow', show);
             bar.hidden = false;
             show();
         })();

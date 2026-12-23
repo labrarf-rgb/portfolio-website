@@ -23,6 +23,15 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
+    // "Back to projects" links return to the filter last picked on projects.html
+    let projectsView = null;
+    try { projectsView = sessionStorage.getItem('projects-view'); } catch {}
+    if (projectsView === 'web' || projectsView === 'android') {
+        document.querySelectorAll('main a[href="projects.html"]').forEach(a => {
+            a.href = 'projects.html#' + projectsView;
+        });
+    }
+
     // index.html is the only page loading this file that carries the form
     const contactForm = document.getElementById('contact-form');
     if (contactForm) {

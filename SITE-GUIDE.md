@@ -286,7 +286,9 @@ and worker scoped there and its cache and storage names starting
 ### Android apps (2026-12-22)
 
 `projects.html` has a filter: All projects, Web apps, Android apps. It opens on All
-projects, and `#web`, `#android` and `#all` link to a view.
+projects, and `#web`, `#android` and `#all` link to a view. The page remembers the
+view for the browser tab, and `script.js` sends "Back to projects" links back to it,
+so write those links as plain `projects.html`.
 Each entry's `data-views` lists the filters it shows under. Estoria and Twenty Q
 have a second, Android-only entry (`data-views="android" hidden`) that links to
 the Android section of their page, so they are not listed twice under All.

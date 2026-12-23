@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en" data-theme="lightning">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Quick Elimination</title>
+    <meta name="description" content="Draw a card. If its rank has already come up, you're out. Last one standing wins." />
+    <link rel="canonical" href="https://www.labrarf.com/quick-elimination/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Quick Elimination" />
+    <meta property="og:description" content="Draw a card. If its rank has already come up, you're out. Last one standing wins." />
+    <meta property="og:url" content="https://www.labrarf.com/quick-elimination/" />
+    <meta property="og:image" content="https://www.labrarf.com/quick-elimination/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Quick Elimination: a fan of playing cards with a lightning bolt" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Quick Elimination" />
+    <meta name="twitter:description" content="Draw a card. If its rank has already come up, you're out. Last one standing wins." />
+    <meta name="twitter:image" content="https://www.labrarf.com/quick-elimination/og-image.png" />
+    <!-- Vite rewrites these root paths with the build's base. -->
+    <link rel="icon" href="/quick-elimination/favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="icon" href="/quick-elimination/icon-192.png" sizes="192x192" type="image/png" />
+    <link rel="apple-touch-icon" href="/quick-elimination/apple-touch-icon.png" />
+    <link rel="manifest" href="/quick-elimination/manifest.webmanifest" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Quick Elim" />
+    <meta name="theme-color" content="#0b0720" />
+    <script>
+      // Set the saved theme before first paint.
+      try {
+        const id = localStorage.getItem("quick-elimination:theme");
+        document.documentElement.dataset.theme = /^(lightning|solitaire|paper)$/.test(id) ? id : "lightning";
+        const color = { solitaire: "#24507c", paper: "#e9e0cd" }[id];
+        if (color) document.querySelector('meta[name="theme-color"]').content = color;
+      } catch {
+        document.documentElement.dataset.theme = "lightning";
+      }
+    </script>
+    <script type="module" crossorigin src="/quick-elimination/assets/index-M36UtbKA.js"></script>
+    <link rel="stylesheet" crossorigin href="/quick-elimination/assets/index-ByJrpbmx.css">
+    <meta name="quick-elimination-build" content="732dc4a">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

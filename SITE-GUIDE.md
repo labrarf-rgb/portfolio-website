@@ -77,7 +77,7 @@ The embed page is tiny and identical across projects except for `<title>`, the
 | File | Purpose |
 | --- | --- |
 | `index.html` | Home page: About, Featured Projects (2-up grid), Contact form |
-| `projects.html` | All Projects: a vertical list of every project, newest first |
+| `projects.html` | All Projects: a vertical list of every project. Estoria is always first, then newest first (order rules in section 5) |
 | `estoria.html` | Case study: Estoria |
 | `estoria-app.html` | Embed: Estoria. **No longer linked** (see 5. "Estoria is not embedded") |
 | `unifycrm.html` / `unifycrm-app.html` | Case study + embed: UnifyCRM |
@@ -354,12 +354,13 @@ Each case study has three phone screenshots and two "Request to test" buttons to
    the current reference) and update: `<title>`, `h1`, the `project-meta` tags,
    both "Open app" hrefs to `<slug>-app.html`, the intro story, the `h2`
    sections, and the closing `embed-section` copy.
-4. **List it on `projects.html`.** Add a new `.project-list-item` at the top
-   (newest first): `.project-meta` + `h3` + `p` + `a.project-item-link` to
-   `<slug>.html`.
+4. **List it on `projects.html`.** Add a new `.project-list-item` directly below
+   Estoria, which always stays first unless Ray says otherwise (see section 5):
+   `.project-meta` + `h3` + `p` + `a.project-item-link` to `<slug>.html`.
 5. **(Optional) Feature it on `index.html`.** Add an `a.card-link > .card`
    (`h3` + `p`) to the Featured Projects `.grid`. Because the grid is 2-up, drop
-   or rotate an existing card rather than letting it overflow.
+   or rotate an existing card rather than letting it overflow. Estoria's card
+   always stays, and stays first.
 6. **Point its privacy policy at `https://www.labrarf.com/privacy.html`** if
    the project ships as an app with a store listing. That page is the catch-all
    and needs no edit to cover a new app. Only write a per-app policy when the

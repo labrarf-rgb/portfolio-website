@@ -136,7 +136,7 @@ told otherwise, not at the very bottom.
 ### Case study (`<slug>.html`)
 Order of elements inside `<main class="container">`:
 1. `<section class="section">` containing, in order:
-   - `a.back-link` to `index.html` ("Back to portfolio")
+   - `a.back-link` to `projects.html` ("Back to projects")
    - `span.section-label` ("Featured Project")
    - `h1` (project name)
    - `div.project-meta` with 3 to 4 `span.project-tag`

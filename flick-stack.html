@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flick Stack | Ray Labra</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo" style="text-decoration:none;">Ray Labra</a>
+            <div class="header-actions">
+                <a href="projects.html" class="social-link" aria-label="Projects" title="Projects">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="3" width="7" height="7"></rect>
+                        <rect x="14" y="3" width="7" height="7"></rect>
+                        <rect x="3" y="14" width="7" height="7"></rect>
+                        <rect x="14" y="14" width="7" height="7"></rect>
+                    </svg>
+                </a>
+                <a href="https://www.linkedin.com/in/labrarf/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn Profile">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                        <rect x="2" y="9" width="4" height="12"></rect>
+                        <circle cx="4" cy="4" r="2"></circle>
+                    </svg>
+                </a>
+                <button id="theme-toggle" aria-label="Toggle dark mode">
+                <svg id="moon-icon" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg>
+                <svg id="sun-icon" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="5"></circle>
+                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- Project Header -->
+        <section class="section">
+            <a href="projects.html#android" class="back-link">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="19" y1="12" x2="5" y2="12"></line>
+                    <polyline points="12 19 5 12 12 5"></polyline>
+                </svg>
+                Back to projects
+            </a>
+
+            <span class="section-label">Android App</span>
+            <h1>Flick Stack</h1>
+
+            <div class="project-meta">
+                <span class="project-tag">Game</span>
+                <span class="project-tag">Android</span>
+                <span class="project-tag">Classic</span>
+                <span class="project-tag">Kotlin</span>
+            </div>
+
+            <a href="testers.html?app=flick-stack" class="btn btn-top">Request to test</a>
+
+            <p>Everyone knows how falling block games work. The question on a phone is how to play one with your thumbs. On-screen buttons take up room the board needs, and you have to look at them, which is the one thing you can't afford once the pieces stack up.</p>
+            <p>So this version has no game buttons. The whole board is the controller.</p>
+
+            <div class="phone-shots">
+                <figure class="case-shot">
+                    <img src="images/flick-stack/play.webp" width="720" height="1600" alt="A white block falling onto a small stack on a black grid." loading="lazy">
+                    <figcaption>Black, white and a grid.</figcaption>
+                </figure>
+                <figure class="case-shot">
+                    <img src="images/flick-stack/stack.webp" width="720" height="1600" alt="A taller stack, with the next piece shown at the top left." loading="lazy">
+                    <figcaption>The next piece is always in view.</figcaption>
+                </figure>
+                <figure class="case-shot">
+                    <img src="images/flick-stack/over.webp" width="720" height="1600" alt="The game over screen with score and high score." loading="lazy">
+                    <figcaption>One tap to go again.</figcaption>
+                </figure>
+            </div>
+
+            <h2>Swipes that match what you mean</h2>
+
+            <ul>
+                <li><strong>Left or right</strong> moves the piece. A quicker swipe moves it further.</li>
+                <li><strong>Up</strong> turns it.</li>
+                <li><strong>Down</strong> lowers it a row. A hard flick, or a double tap, drops it all the way.</li>
+            </ul>
+
+            <p>Each one goes the way the piece goes, so there's very little to learn.</p>
+
+            <h2>Guarding against accidents</h2>
+
+            <p>Swiping has a cost: phones use swipes too. You mean to slide a piece left, and the phone takes you out of the game. So the back gesture does nothing while you play, and the game pauses itself if you leave to answer a message.</p>
+
+            <h2>Keeping it plain</h2>
+
+            <p>The blocks are all white on black. With every piece the same color, you read shapes and gaps. Full rows blink before they go, so you see what you cleared.</p>
+
+            <p>Built in Kotlin.</p>
+        </section>
+
+        <!-- CTA -->
+        <section class="embed-section">
+            <span class="section-label">Internal Testing</span>
+            <h2>Try it on your phone</h2>
+            <p>I share Flick Stack through internal testing on Google Play. Send me the Google account you use on your phone and I'll add you, then email you the link to install it.</p>
+            <a href="testers.html?app=flick-stack" class="btn">Request to test</a>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

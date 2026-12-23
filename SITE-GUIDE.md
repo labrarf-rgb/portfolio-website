@@ -85,7 +85,7 @@ The embed page is tiny and identical across projects except for `<title>`, the
 | `customer-health-score.html` / `customer-health-score-app.html` | Case study + embed: Customer Health Score Dashboard |
 | `contact.html` | Standalone, self-contained contact form (served at `/contact`). Reusable in other webapps and Android WebViews. Not linked from site nav. |
 | `privacy.html` | Catch-all privacy policy, reusable by every current and future app and web app (served at `/privacy`). Deliberately names no app, so a new project can point at it with no edit. Standalone and self-contained, inline CSS, system fonts, no `styles.css` or `script.js`, so it loads cleanly in a bare tab or an Android WebView. Safe to paste into a Google Play listing. Not linked from site nav. The older per-app policies (`estoria/privacy.html`, `twentyq/privacy.html`) stay as they are, since their store listings already point at those URLs. |
-| `flippy-fish.html`, `outpacer.html`, `circle-o-fifths.html`, `music-library-cleaner.html`, `tdl.html`, `xword-puzzle.html` | Case studies: Android apps in Google Play internal testing. No live app to open, so the button is "Request to test" (see 5. "Android apps") |
+| `flippy-fish.html`, `outpacer.html`, `circle-o-fifths.html`, `music-library-cleaner.html`, `tdl.html`, `xword-puzzle.html`, `reset-nap.html`, `mystical-8-ball.html`, `tic-tac-toe.html`, `my-memory.html`, `garaga.html`, `quick-reader.html`, `flick-stack.html`, `snake.html`, `two-dials.html` | Case studies: Android apps shared through Google Play internal testing. No live app to open, so the button is "Request to test" (see 5. "Android apps") |
 | `testers.html` | Tester request form, shared by every Android app. `testers.html?app=<slug>` arrives with that app ticked; people can pick several |
 | `styles.css` | Shared styles + design tokens |
 | `script.js` | Shared theme toggle + contact form |
@@ -277,14 +277,14 @@ Estoria's or Twenty Q's.
 
 ### Android apps (2026-12-22)
 
-`projects.html` has a filter: All projects, Web apps, Android apps. It opens on Web
-apps to keep the page short, and `#web`, `#android` and `#all` link to a view.
+`projects.html` has a filter: All projects, Web apps, Android apps. It opens on All
+projects, and `#web`, `#android` and `#all` link to a view.
 Each entry's `data-views` lists the filters it shows under. Estoria and Twenty Q
 have a second, Android-only entry (`data-views="android" hidden`) that links to
 the Android section of their page, so they are not listed twice under All.
 Without JavaScript the filter is hidden and the full list shows.
 
-The apps are in internal testing on Google Play, so there is no public link.
+The apps are shared through internal testing on Google Play, so there is no public link.
 Each case study has three phone screenshots and two "Request to test" buttons to
 `testers.html?app=<slug>`, in place of "Open app".
 
@@ -401,6 +401,15 @@ Android apps, under the Android apps filter on `projects.html`, none featured:
 | `music-library-cleaner` | Music Library Cleaner |
 | `tdl` | TDL |
 | `xword-puzzle` | X-Word Puzzle |
+| `reset-nap` | Reset Nap |
+| `mystical-8-ball` | Mystical 8 Ball |
+| `tic-tac-toe` | Tic Tac Toe |
+| `my-memory` | My Memory |
+| `garaga` | Garaga |
+| `quick-reader` | Quick Reader |
+| `flick-stack` | Flick Stack |
+| `snake` | Snake |
+| `two-dials` | Two Dials |
 | `estoria` (`#android`) | Estoria for Android |
 | `twentyq` (`#android`) | Twenty Q for Android |
 
@@ -849,3 +858,10 @@ Newest entries at the bottom.
 - **Projects page** gained the All projects / Web apps / Android apps filter.
 - **Case studies rewritten** around product decisions instead of how the apps
   were built.
+
+### 2026-12-23 - Nine more Android apps
+
+- **New case studies:** Reset Nap, Mystical 8 Ball, Tic Tac Toe, My Memory,
+  Garaga, Quick Reader, Flick Stack, Snake and Two Dials. All added to the tester
+  form.
+- **Projects page** now opens on All projects.

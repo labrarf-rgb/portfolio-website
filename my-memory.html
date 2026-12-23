@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Memory | Ray Labra</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo" style="text-decoration:none;">Ray Labra</a>
+            <div class="header-actions">
+                <a href="projects.html" class="social-link" aria-label="Projects" title="Projects">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="3" width="7" height="7"></rect>
+                        <rect x="14" y="3" width="7" height="7"></rect>
+                        <rect x="3" y="14" width="7" height="7"></rect>
+                        <rect x="14" y="14" width="7" height="7"></rect>
+                    </svg>
+                </a>
+                <a href="https://www.linkedin.com/in/labrarf/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn Profile">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                        <rect x="2" y="9" width="4" height="12"></rect>
+                        <circle cx="4" cy="4" r="2"></circle>
+                    </svg>
+                </a>
+                <button id="theme-toggle" aria-label="Toggle dark mode">
+                <svg id="moon-icon" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg>
+                <svg id="sun-icon" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="5"></circle>
+                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- Project Header -->
+        <section class="section">
+            <a href="projects.html#android" class="back-link">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="19" y1="12" x2="5" y2="12"></line>
+                    <polyline points="12 19 5 12 12 5"></polyline>
+                </svg>
+                Back to projects
+            </a>
+
+            <span class="section-label">Android App</span>
+            <h1>My Memory</h1>
+
+            <div class="project-meta">
+                <span class="project-tag">Game</span>
+                <span class="project-tag">Android</span>
+                <span class="project-tag">Card Game</span>
+                <span class="project-tag">Kotlin</span>
+            </div>
+
+            <a href="testers.html?app=my-memory" class="btn btn-top">Request to test</a>
+
+            <p>My Memory is the matching game you played as a kid. Flip two cards, remember what you saw, find every pair.</p>
+            <p>The rules don't need improving. What a phone version can do well is everything around them: getting you into a game quickly, staying quiet while you concentrate, and making the end feel like something.</p>
+
+            <div class="phone-shots">
+                <figure class="case-shot">
+                    <img src="images/my-memory/play.webp" width="720" height="1600" alt="A medium game in progress, with some pairs matched and the rest face down." loading="lazy">
+                    <figcaption>Matched pairs fade back.</figcaption>
+                </figure>
+                <figure class="case-shot">
+                    <img src="images/my-memory/cascade.webp" width="720" height="1600" alt="Cards bouncing off the board and leaving trails after a win." loading="lazy">
+                    <figcaption>The payoff.</figcaption>
+                </figure>
+                <figure class="case-shot">
+                    <img src="images/my-memory/win.webp" width="720" height="1600" alt="The Congratulations panel, showing nine pairs found in 17 moves." loading="lazy">
+                    <figcaption>Go again, or change the size.</figcaption>
+                </figure>
+            </div>
+
+            <h2>Quiet while you play</h2>
+
+            <p>There are three sizes, 8, 18 or 24 cards, and each one says how many pairs you're in for. Once you start, the screen has the cards, your moves and your pairs. There's no countdown. You're scored on moves, so it rewards remembering over rushing.</p>
+            <p>Matched pairs fade back and stay where they were. The board gets easier to read as you go, and you don't lose your sense of where things are.</p>
+
+            <h2>A proper ending</h2>
+
+            <p>When the last pair is found, the cards leap off the board and bounce away, the way old computer solitaire used to end. It earns its few seconds, and one tap skips it for the tenth time you see it. If you've turned animations off on your phone, it doesn't play at all.</p>
+            <p>Then the next game is right there, with the size picker beside it, so there's no trip back through a menu.</p>
+
+            <h2>Playable without seeing the pictures</h2>
+
+            <p>Each card tells a screen reader where it is and whether it's face down, showing or matched.</p>
+
+            <p>Built in Kotlin.</p>
+        </section>
+
+        <!-- CTA -->
+        <section class="embed-section">
+            <span class="section-label">Internal Testing</span>
+            <h2>Try it on your phone</h2>
+            <p>I share My Memory through internal testing on Google Play. Send me the Google account you use on your phone and I'll add you, then email you the link to install it.</p>
+            <a href="testers.html?app=my-memory" class="btn">Request to test</a>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

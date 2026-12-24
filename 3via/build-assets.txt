@@ -4,6 +4,7 @@ cinzel-latin-700-normal-C-gK7hA8.woff
 cinzel-latin-700-normal-Dkw14w9r.woff2
 cinzel-latin-ext-700-normal-C24KFjuG.woff2
 cinzel-latin-ext-700-normal-CORa-yIv.woff
+cozy-token-C_yvndq5.m4a
 hanken-grotesk-latin-400-normal-BG6hkEXj.woff2
 hanken-grotesk-latin-400-normal-CjyVwvJV.woff
 hanken-grotesk-latin-700-normal-6IGCzoPh.woff
@@ -22,8 +23,8 @@ hanken-grotesk-vietnamese-700-normal-C4RNfQp6.woff2
 hanken-grotesk-vietnamese-700-normal-CslVg6dq.woff
 hanken-grotesk-vietnamese-800-normal-Botv5QzP.woff
 hanken-grotesk-vietnamese-800-normal-rhXM_bnk.woff2
-index-Bd-X-bJg.css
-index-DyNxEhpv.js
+index-BRs8czyL.css
+index-kkIO5FmB.js
 nunito-cyrillic-400-normal-D1j0u8EH.woff
 nunito-cyrillic-400-normal-xAOo5cBP.woff2
 nunito-cyrillic-700-normal-DP36NgGt.woff2
@@ -54,6 +55,7 @@ nunito-vietnamese-700-normal-C9SQsXvj.woff
 nunito-vietnamese-700-normal-Ch8EUCfz.woff2
 nunito-vietnamese-800-normal-D_CZYdm9.woff2
 nunito-vietnamese-800-normal-Dz0hZPb5.woff
+roll-again-DNbtPmi0.m4a
 spectral-cyrillic-300-normal-6o5Qi3HZ.woff
 spectral-cyrillic-300-normal-TT4edCfe.woff2
 spectral-cyrillic-400-normal-Bx9Tn3WZ.woff2
@@ -94,3 +96,4 @@ spectral-vietnamese-700-normal-BDOV0CSH.woff
 spectral-vietnamese-700-normal-c8nu78US.woff2
 spectral-vietnamese-800-normal-7dVzqE0F.woff
 spectral-vietnamese-800-normal-Cp95X76W.woff2
+victory-march-CRptGzlY.m4a

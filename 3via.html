@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3via | Ray Labra</title>
+    <meta name="description" content="A party trivia game for family gatherings, for 2 to 10 players on one shared screen. Answer, spin the wheel and race to the finish.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo" style="text-decoration:none;">Ray Labra</a>
+            <div class="header-actions">
+                <a href="projects.html" class="social-link" aria-label="Projects" title="Projects">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="3" width="7" height="7"></rect>
+                        <rect x="14" y="3" width="7" height="7"></rect>
+                        <rect x="3" y="14" width="7" height="7"></rect>
+                        <rect x="14" y="14" width="7" height="7"></rect>
+                    </svg>
+                </a>
+                <a href="https://www.linkedin.com/in/labrarf/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn Profile">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                        <rect x="2" y="9" width="4" height="12"></rect>
+                        <circle cx="4" cy="4" r="2"></circle>
+                    </svg>
+                </a>
+                <button id="theme-toggle" aria-label="Toggle dark mode">
+                <svg id="moon-icon" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg>
+                <svg id="sun-icon" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="5"></circle>
+                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- Project Header -->
+        <section class="section">
+            <a href="projects.html" class="back-link">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="19" y1="12" x2="5" y2="12"></line>
+                    <polyline points="12 19 5 12 12 5"></polyline>
+                </svg>
+                Back to projects
+            </a>
+
+            <span class="section-label">Featured Project</span>
+            <h1>3via</h1>
+
+            <div class="project-meta">
+                <span class="project-tag">Party Game</span>
+                <span class="project-tag">Trivia</span>
+                <span class="project-tag">Web App</span>
+                <span class="project-tag">React</span>
+            </div>
+
+            <a href="/3via/" target="_blank" class="btn btn-top">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+                Open app
+            </a>
+
+            <p>3via is a party trivia game I built for family gatherings. Everyone plays on one screen, such as a laptop connected to the TV, or a tablet. You answer a question, spin a wheel, and move someone up or down the board, maybe yourself. First to the finish wins.</p>
+
+            <figure class="case-shot">
+                <img src="images/3via/jungle-turn.webp" width="1600" height="1000" alt="3via's jungle board with four players' pieces spread along the path and a question with four answers beside it." loading="lazy">
+                <figcaption>A turn in the Jungle theme. The board stays up while the question is asked.</figcaption>
+            </figure>
+
+            <h2>One screen, board always in view</h2>
+            <p>I kept it to one shared screen, so everyone follows the same board. I wanted it to feel like a real board game you're traveling through, so it's a map with a start, a finish and a piece for each player or team. It never hides behind a tab. Questions, answers and the wheel sit beside it, and scores sit underneath.</p>
+
+            <h2>How a turn works</h2>
+            <p>You get a multiple choice question with four answers. Get it right and you move up one step and take a protection card. Get it wrong and you get neither.</p>
+            <p>Then you spin. On the number wheel you pick the player and the wheel picks how far. On the name wheel you pick how far and the wheel picks the player, and your own name is on it. The amounts run from three steps back to three steps forward. I took zero off both wheels, so every spin calls for a step one way or the other.</p>
+            <p>I also stopped scores at zero, so nobody goes below the start.</p>
+
+            <figure class="case-shot">
+                <img src="images/3via/spin.webp" width="1600" height="1000" alt="The number wheel and name wheel choices above a wheel marked from minus three to plus three, with the board alongside." loading="lazy">
+                <figcaption>Choose which wheel to spin.</figcaption>
+            </figure>
+
+            <h2>Cards that go back to the middle</h2>
+            <p>There are two cards, one of each. Safe from step back cancels a loss, and it's used for you automatically. Safe from selection stops a player or the name wheel from picking you, and you decide when to play it.</p>
+            <p>They're tokens with a home in the middle of the board. Win one and it travels to you. Take one from another player and you watch it leave them. Use it and it travels back to the middle, ready for the next right answer.</p>
+
+            <figure class="case-shot">
+                <img src="images/3via/cards.webp" width="1600" height="1000" alt="A 3via board with the Safe from selection token in the middle and the Safe from step back token under Ben's name." loading="lazy">
+                <figcaption>One card at home, one with a player.</figcaption>
+            </figure>
+
+            <h2>Somewhere safe to stand</h2>
+            <p>Simulated games showed that the first version of the rules could drag on if people kept knocking each other back. So every third space is safe: once you reach one, you can't be pushed back past it.</p>
+
+            <h2>Five themes, five boards</h2>
+            <p>Jungle, Snakes &amp; ladders, Treasure map, Game show and Papery. My early mockups all shared one layout, so now each theme has its own route and its own card tokens. Pick one when you start, or switch in the middle of a game. The theme changes the look and the route, never the rules.</p>
+
+            <figure class="case-shot">
+                <img src="images/3via/theme-snakes.webp" width="1600" height="1000" alt="The Snakes and ladders board, a grid of bright squares framed by snakes and ladders." loading="lazy">
+                <figcaption>Snakes &amp; ladders.</figcaption>
+            </figure>
+            <figure class="case-shot">
+                <img src="images/3via/theme-treasure.webp" width="1600" height="1000" alt="The Treasure map board, a dotted route from a harbor to the treasure." loading="lazy">
+                <figcaption>Treasure map.</figcaption>
+            </figure>
+            <figure class="case-shot">
+                <img src="images/3via/theme-gameshow.webp" width="1600" height="1000" alt="The Game show board under stage lights, ending at a jackpot space." loading="lazy">
+                <figcaption>Game show.</figcaption>
+            </figure>
+            <figure class="case-shot">
+                <img src="images/3via/theme-papery.webp" width="1600" height="1000" alt="The Papery board, a quiet hand-drawn road on cream paper." loading="lazy">
+                <figcaption>Papery.</figcaption>
+            </figure>
+
+            <h2>Questions, including yours</h2>
+            <p>It comes with 500 questions across ten subjects, written for ages 8 and up. In a separate check, the questions were answered without seeing the marked answers, then compared and corrected.</p>
+            <p>You can write your own too, such as family stories and in-jokes, and play them alone or mixed with the built-in ones. They live in your browser, so export a copy now and then.</p>
+
+            <figure class="case-shot">
+                <img src="images/3via/own-questions.webp" width="1600" height="1000" alt="The form for a new question, with four answer boxes and one marked correct." loading="lazy">
+                <figcaption>Adding a question of your own.</figcaption>
+            </figure>
+
+            <h2>What it does</h2>
+            <ul>
+                <li><strong>2 to 10 players.</strong> Turn order is random, and from six players you can make teams of two.</li>
+                <li><strong>Short or long.</strong> Play to 9, 12 or 15.</li>
+                <li><strong>People come and go.</strong> Someone can join late or leave, and you can finish early and let the leader win.</li>
+                <li><strong>Skip a bad question.</strong> Draw another, with no penalty.</li>
+                <li><strong>Pick up where you left off.</strong> The game is saved as you play, so a refresh doesn't lose it.</li>
+                <li><strong>Your own questions.</strong> Add, edit, delete, export and import.</li>
+                <li><strong>No account.</strong> Names, games and your questions stay in your browser.</li>
+                <li><strong>Offline and installable.</strong> After your first visit it works with no connection, and you can install it as an app.</li>
+            </ul>
+
+            <p>Built with Vite, React and TypeScript.</p>
+        </section>
+
+        <!-- CTA -->
+        <section class="embed-section">
+            <span class="section-label">Live Demo</span>
+            <h2>Try it yourself</h2>
+            <p>Got people coming over? Put it on the biggest screen you have, type in the names and start. You'll want a laptop, TV or tablet. A phone screen is too small.</p>
+            <a href="/3via/" target="_blank" class="btn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+                Open app
+            </a>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

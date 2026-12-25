@@ -23,8 +23,8 @@ hanken-grotesk-vietnamese-700-normal-C4RNfQp6.woff2
 hanken-grotesk-vietnamese-700-normal-CslVg6dq.woff
 hanken-grotesk-vietnamese-800-normal-Botv5QzP.woff
 hanken-grotesk-vietnamese-800-normal-rhXM_bnk.woff2
-index-BRs8czyL.css
-index-kkIO5FmB.js
+index-CBi4zgm_.css
+index-Cz3j5YDg.js
 nunito-cyrillic-400-normal-D1j0u8EH.woff
 nunito-cyrillic-400-normal-xAOo5cBP.woff2
 nunito-cyrillic-700-normal-DP36NgGt.woff2

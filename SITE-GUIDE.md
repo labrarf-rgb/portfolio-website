@@ -135,7 +135,8 @@ then a `.project-list` of `.project-list-item` blocks. Each item is:
 The bottom is a reserved slot holding the two quizzes as a pair, Reader Type
 then Poem Type, in the order they were built and by Ray's request; everything
 between them is newest first. A new project goes directly below Estoria unless
-told otherwise, not at the very bottom.
+told otherwise, not at the very bottom. Twenty Q and then Mahjong follow the
+quizzes, as the last web apps before the Android apps, also by Ray's request.
 
 ### Case study (`<slug>.html`)
 Order of elements inside `<main class="container">`:
@@ -406,7 +407,6 @@ does not show, hard refresh (Cmd+Shift+R) or wait for the CDN to flush.
 | Slug | Title | Live app URL | Featured on home? |
 | --- | --- | --- | --- |
 | `estoria` | Estoria | https://www.labrarf.com/estoria/ (same-origin copy; source also live at https://labrarf-rgb.github.io/estoria/) | Yes |
-| `mahjong` | Mahjong | https://www.labrarf.com/mahjong/ (same-origin copy, the only live URL; source repo `labrarf-rgb/mahjong` is private, so the case study does not link it) | No |
 | `ttepub` | TTePub | https://www.labrarf.com/ttepub/ (same-origin copy, the only live URL; source repo `labrarf-rgb/ttepub` is private, so the case study does not link it) | No |
 | `quick-elimination` | Quick Elimination | https://www.labrarf.com/quick-elimination/ (same-origin copy, the only live URL; source repo `labrarf-rgb/quick-elimination` is private, so the case study does not link it) | No |
 | `3via` | 3via | https://www.labrarf.com/3via/ (same-origin copy, the only live URL; source repo is not linked from the case study) | No |
@@ -417,6 +417,7 @@ does not show, hard refresh (Cmd+Shift+R) or wait for the CDN to flush.
 | `reader-type` | Reader Type | https://www.labrarf.com/reader-type/ (same-origin copy, the only live URL; the source repo `labrarf-rgb/online-quiz` is private) | No |
 | `poem-type` | Poem Type | https://www.labrarf.com/poem-type/ (same-origin copy, the only live URL; shares the private `labrarf-rgb/online-quiz` source repo with Reader Type) | No |
 | `twentyq` | Twenty Q | https://www.labrarf.com/twentyq/ (same-origin copy, the only live URL; source repo `labrarf-rgb/twentyq`; privacy policy at https://www.labrarf.com/twentyq/privacy.html, also used by the Android app's Play listing) | No |
+| `mahjong` | Mahjong | https://www.labrarf.com/mahjong/ (same-origin copy, the only live URL; source repo `labrarf-rgb/mahjong` is private, so the case study does not link it) | No |
 
 Android apps, under the Android apps filter on `projects.html`, none featured:
 
@@ -441,13 +442,14 @@ Android apps, under the Android apps filter on `projects.html`, none featured:
 | `twentyq` (`#android`) | Twenty Q for Android |
 
 All twelve web projects appear on `projects.html`. Featured on the home page is currently
-Estoria and UnifyCRM only. Mahjong (2026-12-25) sits immediately after Estoria,
-then TTePub (2026-11-26), on the page and in the registry. 3via
+Estoria and UnifyCRM only. TTePub sits immediately after Estoria, at Ray's
+request (2026-11-26), and its registry row follows Estoria's to match. 3via
 (2026-12-24) sits directly after TTePub, then Quick Elimination (2026-12-23),
 on the page and in the registry. Reader Type and Poem Type sit last as a pair,
 in that order, and
-Twenty Q now sits after them as the very last item, at Ray's request
-(2026-11-01). None of the three is featured.
+Twenty Q sits after them, at Ray's request (2026-11-01). Mahjong follows it as the
+last web app, just before the Android apps, also at Ray's request (2026-12-25).
+None of the four is featured.
 
 ---
 
@@ -923,8 +925,9 @@ Newest entries at the bottom.
 - **New project: Mahjong** (`mahjong.html`), four-player mahjong against three
   bots. It links straight to `/mahjong/`, no `-app.html` wrapper (section 5).
   The app is published from its own repo, not by hand here.
-- **Placed directly after Estoria** on `projects.html`, ahead of TTePub, under
-  All and Web apps. Not featured on the home page.
+- **Placed after Twenty Q** on `projects.html`, the last web app before the
+  Android apps, at Ray's request (it launched directly after Estoria and moved the
+  same day). Under All and Web apps. Not featured on the home page.
 - **Screenshots** in `images/mahjong/`, nine at 720px in `.phone-shots`, all from
   the live game.
 - **When Riichi or American ships:** add a section for it, trim "Coming next",

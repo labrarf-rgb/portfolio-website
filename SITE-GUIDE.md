@@ -928,11 +928,12 @@ Newest entries at the bottom.
 - **Placed after Twenty Q** on `projects.html`, the last web app before the
   Android apps, at Ray's request (it launched directly after Estoria and moved the
   same day). Under All and Web apps. Not featured on the home page.
-- **Screenshots** in `images/mahjong/`, nine at 720px in `.phone-shots`, all from
-  the live game.
-- **When Riichi or American ships:** add a section for it, trim "Coming next",
-  and add its name to the "Choose your rules" line. HTML comments mark both
-  spots. The listing, intro and closing text name no missing ruleset, so they
-  can stay.
+- **Screenshots** in `images/mahjong/`, twelve at 720px in `.phone-shots`, all
+  from the live game.
+- **Riichi added** once it was live: its own section with three screenshots from
+  one hand, and "Coming next" trimmed to American.
+- **When American ships:** add a section for it, remove "Coming next", and add
+  its name to the "Choose your rules" line. HTML comments mark both spots. The
+  listing, intro and closing text name no missing ruleset, so they can stay.
 - **Address:** `/mahjong/` is the game. `/mahjong` without the slash opens the
   case study, the same as `/3via`.

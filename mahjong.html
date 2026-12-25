@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mahjong | Ray Labra</title>
+    <meta name="description" content="Four-player mahjong against three bots, designed for a phone first. Start with simple rules and ask for a hint whenever you need one.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo" style="text-decoration:none;">Ray Labra</a>
+            <div class="header-actions">
+                <a href="projects.html" class="social-link" aria-label="Projects" title="Projects">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="3" width="7" height="7"></rect>
+                        <rect x="14" y="3" width="7" height="7"></rect>
+                        <rect x="3" y="14" width="7" height="7"></rect>
+                        <rect x="14" y="14" width="7" height="7"></rect>
+                    </svg>
+                </a>
+                <a href="https://www.linkedin.com/in/labrarf/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn Profile">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                        <rect x="2" y="9" width="4" height="12"></rect>
+                        <circle cx="4" cy="4" r="2"></circle>
+                    </svg>
+                </a>
+                <button id="theme-toggle" aria-label="Toggle dark mode">
+                <svg id="moon-icon" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg>
+                <svg id="sun-icon" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="5"></circle>
+                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- Project Header -->
+        <section class="section">
+            <a href="projects.html" class="back-link">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="19" y1="12" x2="5" y2="12"></line>
+                    <polyline points="12 19 5 12 12 5"></polyline>
+                </svg>
+                Back to projects
+            </a>
+
+            <span class="section-label">Featured Project</span>
+            <h1>Mahjong</h1>
+
+            <div class="project-meta">
+                <span class="project-tag">Tile Game</span>
+                <span class="project-tag">Single Player</span>
+                <span class="project-tag">Web App</span>
+                <span class="project-tag">React</span>
+            </div>
+
+            <a href="/mahjong/" target="_blank" class="btn btn-top">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+                Open app
+            </a>
+
+            <p>Mahjong is a four-player tile game, and it's a lot to take in at once. There are 136 tiles or more, the rules change from place to place, and some versions won't let you win with a finished hand unless it scores enough. You also need three other people.</p>
+            <p>This version is you against three bots, on your phone or computer. I wanted it to be simple, easy to pick up, and fully playable on a phone screen. It's the four-player game, not the tile-matching solitaire that shares its name.</p>
+
+            <div class="phone-shots">
+                <figure class="case-shot">
+                    <img src="images/mahjong/hint.webp" width="720" height="1421" alt="A game in progress on a phone. A hint reads: Discard 7 Characters. Then you are one tile from winning: 9 Dots or 5 Bamboo. The suggested tile is outlined and tagged Discard." loading="lazy">
+                    <figcaption>Hint names a discard and says why.</figcaption>
+                </figure>
+                <figure class="case-shot">
+                    <img src="images/mahjong/claim.webp" width="720" height="1421" alt="Jun has discarded a Green dragon. Two Green dragons in the player's hand are outlined, above buttons for Hint, Pung and Pass." loading="lazy">
+                    <figcaption>When you can take a discard, the tiles that match are outlined.</figcaption>
+                </figure>
+                <figure class="case-shot">
+                    <img src="images/mahjong/score.webp" width="720" height="1421" alt="The end of a hand, headed You win. The winning tiles are grouped into sets, with a list of what earned points and what each bot pays." loading="lazy">
+                    <figcaption>Every point on the score screen comes with a reason.</figcaption>
+                </figure>
+            </div>
+
+            <h2>Start where any complete hand wins</h2>
+            <p>I wanted several rulesets in one game, which pulls against keeping it simple. So they ship one at a time, starting with the easiest, and each release is a complete game.</p>
+            <p>The first was Simplified Hong Kong. Any four sets and a pair win. There's no minimum score and there are no flower tiles, so a beginner never finishes a hand and gets told it doesn't count. The cost is some of the strategy, and that's what the next ruleset adds.</p>
+
+            <h2>A hint that explains itself</h2>
+            <p>A rules page teaches you how the game works, but not what to do with the 14 tiles in front of you. So there's a Hint button on every turn. It picks a tile to discard, gives the reason in a sentence, and tells you how far you are from winning. When you can take someone else's discard, it tells you whether to take it or pass.</p>
+            <p>Hint works only from what you can see, and so do the bots. Nobody peeks at a hidden hand. When a discard is no use to you, play carries on at its normal pace, so a pause never gives away that a bot was thinking about it.</p>
+
+            <h2>Bots you can beat</h2>
+            <p>At Normal strength, the bots are hard going for a newcomer. In simulated games on the simplified rules, a stand-in for a beginner won about 13% of the hands that anyone won. An even share is 25%.</p>
+            <p>So I added an Easy level, where the bots slip up more often and claim fewer tiles. There, the same simulated beginner wins about 23%. Easy is where a new player starts, and Normal is one tap away.</p>
+
+            <h2>Fourteen tiles on a phone</h2>
+            <p>The phone layout came first, and the hand was the hard part. Fourteen tiles in one row would be too small to tap, so they sit in two rows of seven. Tap a tile to lift it, then tap it again to discard it. The extra tap slows you down a little, but a discard can't be undone, and it catches the wrong ones.</p>
+            <p>On a shorter screen, the discards shrink and your own tiles stay the same size. The tiles have plain numbers, letters for the winds and simple symbols for the dragons, so you don't need to read Chinese to play.</p>
+
+            <h2>Three themes</h2>
+            <p>I chose the look from mockups before anything was built, and settled on three themes: Green, Paper and Dark. It's one choice, with no separate light and dark setting to think about. You can switch in the middle of a game.</p>
+
+            <div class="phone-shots">
+                <figure class="case-shot">
+                    <img src="images/mahjong/theme-green.webp" width="720" height="1421" alt="A game in the Green theme: ivory tiles on a green felt table." loading="lazy">
+                    <figcaption>Green, the default.</figcaption>
+                </figure>
+                <figure class="case-shot">
+                    <img src="images/mahjong/theme-paper.webp" width="720" height="1421" alt="The same moment in the Paper theme: white tiles on warm cream." loading="lazy">
+                    <figcaption>Paper.</figcaption>
+                </figure>
+                <figure class="case-shot">
+                    <img src="images/mahjong/theme-dark.webp" width="720" height="1421" alt="The same moment in the Dark theme: dark tiles with lighter suit colors on a warm dark gray." loading="lazy">
+                    <figcaption>Dark.</figcaption>
+                </figure>
+            </div>
+
+            <h2>Then the full scoring rules</h2>
+            <p>Full Hong Kong keeps the same table and adds the depth: flower and season tiles, the longer scoring list, and a minimum score. Scores are counted in faan, and a hand needs 3 of them to win, or 1 if you'd like it gentler. Play one round or a full game of four.</p>
+            <p>That minimum changed what a good hint is. The quickest way to finish a hand can leave it too cheap to win. So here Hint names a hand worth aiming for, and tells you when claiming a tile would spoil it. If you do finish one that's too cheap, the game says how many faan you have.</p>
+
+            <div class="phone-shots">
+                <figure class="case-shot">
+                    <img src="images/mahjong/full-season.webp" width="720" height="1421" alt="A Full Hong Kong game. The message reads: You drew a season. The season tile sits face up under Your flowers, above the hand." loading="lazy">
+                    <figcaption>Flowers and seasons are set aside and replaced for you.</figcaption>
+                </figure>
+                <figure class="case-shot">
+                    <img src="images/mahjong/full-hint.webp" width="720" height="1421" alt="A hint in Full Hong Kong reads: Discard North wind: nothing near it. Aim for one suit, Characters, 4 to go." loading="lazy">
+                    <figcaption>Hints aim for a hand that scores enough.</figcaption>
+                </figure>
+                <figure class="case-shot">
+                    <img src="images/mahjong/full-score.webp" width="720" height="1421" alt="The end of a hand that Jun won, with three lines worth 1 faan each: claimed no sets, all four sets are runs, and no flowers or seasons." loading="lazy">
+                    <figcaption>The minimum is 3 faan. Jun just made it.</figcaption>
+                </figure>
+            </div>
+
+            <!-- Rulesets still to come. When one ships, move it up into its own section and trim this one. -->
+            <h2>Coming next</h2>
+            <p>Japanese Riichi and American are next. They'll join the same game at the same address.</p>
+
+            <h2>What it does</h2>
+            <ul>
+                <!-- Add each new ruleset to this first line. -->
+                <li><strong>Choose your rules.</strong> Simplified Hong Kong or Full Hong Kong.</li>
+                <li><strong>Hints when you want them.</strong> What to discard, what to take, and why.</li>
+                <li><strong>Easy or Normal bots.</strong> Change the level whenever you start a new game.</li>
+                <li><strong>Rules in plain words.</strong> How to play is there before you start and in the middle of a game.</li>
+                <li><strong>Pick up where you left off.</strong> The game is saved as you play, so you can close it and continue later.</li>
+                <li><strong>No account.</strong> Your game and settings stay in your browser.</li>
+            </ul>
+
+            <p>Built with Vite, React and TypeScript.</p>
+        </section>
+
+        <!-- CTA -->
+        <section class="embed-section">
+            <span class="section-label">Live Demo</span>
+            <h2>Try it yourself</h2>
+            <p>Open it on your phone or computer and press New game. If you've never played, leave it on Simplified Hong Kong and press Hint on your first turn.</p>
+            <a href="/mahjong/" target="_blank" class="btn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+                Open app
+            </a>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

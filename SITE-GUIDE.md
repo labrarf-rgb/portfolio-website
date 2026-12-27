@@ -937,3 +937,9 @@ Newest entries at the bottom.
   That was the last planned ruleset.
 - **Address:** `/mahjong/` is the game. `/mahjong` without the slash opens the
   case study, the same as `/3via`.
+
+### 2026-12-27 - Quick Elimination: music
+
+- The app now has background music, four tracks per theme. Added a "Music to
+  match" section to `quick-elimination.html` and mentioned it in the
+  `projects.html` entry. Screenshots predate the music button.

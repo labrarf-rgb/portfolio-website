@@ -5,6 +5,10 @@
  * scope /quick-elimination/, and every cache it creates or deletes starts with
  * "quick-elimination-".
  *
+ * Music is left out of the install: it is large and optional. The page itself keeps each
+ * track it has played in "quick-elimination-music" (see src/app/tracks.ts), which lasts
+ * across deploys and is read from there first.
+ *
  * The page registers it as `sw.js?v=<commit>`, the SHA the build stamps into index.html, so
  * each deploy installs a new worker with its own cache. Pages are fetched from the network
  * first; the cache is only the fallback with no network. A new worker takes over at once:
@@ -20,6 +24,8 @@ const KILL_SWITCH = false;
 const PREFIX = "quick-elimination-";
 const BUILD = new URL(self.location.href).searchParams.get("v") || "dev";
 const SHELL = `${PREFIX}shell-${BUILD}`;
+/** Filled and pruned by the page, not here. */
+const MUSIC = `${PREFIX}music`;
 
 /** Files the app needs offline that index.html's asset names don't cover. */
 const EXTRAS = [
@@ -31,9 +37,9 @@ const EXTRAS = [
 ];
 
 /** Delete this app's caches, except `keep`, and nothing else on the origin. */
-async function dropCaches(keep) {
+async function dropCaches(...keep) {
   const names = await caches.keys();
-  await Promise.all(names.filter((n) => n.startsWith(PREFIX) && n !== keep).map((n) => caches.delete(n)));
+  await Promise.all(names.filter((n) => n.startsWith(PREFIX) && !keep.includes(n)).map((n) => caches.delete(n)));
 }
 
 /**
@@ -68,7 +74,7 @@ async function precache() {
   const seen = new Set();
   while (queue.length) {
     const url = queue.shift();
-    if (seen.has(url)) continue;
+    if (seen.has(url) || url.endsWith(".m4a")) continue;
     seen.add(url);
     const res = await fetch(url);
     if (!res.ok) throw new Error(`${url}: ${res.status}`);
@@ -90,7 +96,7 @@ self.addEventListener("activate", (e) =>
         await self.registration.unregister();
         return;
       }
-      await dropCaches(SHELL);
+      await dropCaches(SHELL, MUSIC);
       await self.clients.claim();
     })(),
   ),

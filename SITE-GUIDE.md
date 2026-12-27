@@ -943,3 +943,9 @@ Newest entries at the bottom.
 - The app now has background music, four tracks per theme. Added a "Music to
   match" section to `quick-elimination.html` and mentioned it in the
   `projects.html` entry. Screenshots predate the music button.
+
+### 2026-12-27 - Quick Elimination: sound effects
+
+- The app now has sound effects, in each theme's own style. Added a "Hearing the
+  card" section to `quick-elimination.html`, after "Music to match", and
+  mentioned them in the `projects.html` entry.

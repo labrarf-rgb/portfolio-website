@@ -949,3 +949,20 @@ Newest entries at the bottom.
 - The app now has sound effects, in each theme's own style. Added a "Hearing the
   card" section to `quick-elimination.html`, after "Music to match", and
   mentioned them in the `projects.html` entry.
+
+### 2026-12-27 - Estoria case study brought up to v5
+
+- **New sections** in `estoria.html`: "Not everything is a novel" (single pieces,
+  anthologies, short story templates), "From first draft to done" (Pace, page
+  counts, Proofread) and "Your story, in your own Drive" (sync). New bullets for
+  character relationships and background scenes.
+- **Corrected:** "no backend" and "cloud sync could be added later" (Drive sync is
+  live, with a small sign-in helper), the scene labels Estoria has dropped, and the
+  "Prototype" tag, here and on `projects.html`. The `index.html` and
+  `projects.html` blurbs match.
+- **The last section is now "Try Estoria on the web"** with an "Open web app"
+  button, at Ray's request. It follows the Android section, so "Try it yourself"
+  read as if it meant the phone app.
+- **First web screenshots** for Estoria: `images/estoria/web-*.webp`, 1600 x 1000,
+  taken from the built-in sample story with made-up prose and relationships.
+- Not claimed on the page: Proofread marks on the phone (they are web only).

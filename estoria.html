@@ -62,7 +62,6 @@
             <h1>Estoria</h1>
 
             <div class="project-meta">
-                <span class="project-tag">Prototype</span>
                 <span class="project-tag">Writing Tool</span>
                 <span class="project-tag">Web App</span>
                 <span class="project-tag">React</span>
@@ -81,32 +80,67 @@
 
             <p>The harder problem was time away. Step back from a story for a few weeks and you lose the thread: what a character knew at a given point, why you made a particular choice, the idea you meant to circle back to and never wrote down. I wanted a single place that held all of it for me, the people, the places, the timeline, and the reasoning behind the plot, so coming back to a story felt like returning to a desk I had left organized rather than starting over. I built Estoria for myself first, and if it helps other writers keep their stories straight, even better.</p>
 
-            <p>Estoria is where a novelist maps a story and writes it. You arrange chapters as cards on an infinite canvas, map the scenes inside each chapter, keep characters and worldbuilding close at hand, write the prose itself inside the chapter you planned, and bring an existing manuscript in with a little help from AI. It is meant to feel like a calm, papery desk tool rather than a busy piece of software, so the story stays in front of you and the interface gets out of the way.</p>
+            <p>Estoria is where a writer maps a story and writes it. You arrange chapters as cards on an infinite canvas, map the scenes inside each chapter, keep characters and worldbuilding close at hand, write the prose itself inside the chapter you planned, and bring an existing manuscript in with a little help from AI. It is meant to feel like a calm, papery desk tool rather than a busy piece of software, so the story stays in front of you and the interface gets out of the way.</p>
 
             <h2>Structure without the blank page</h2>
             <p>Plotting from nothing is the hardest part of starting, so Estoria leans on methods writers already trust. It ships with skeletons drawn from well-known story-structure frameworks, including the Hero's Journey, Save the Cat, Dan Harmon's Story Circle, and Kishotenketsu, among others. Pick one and the chapters and beats are laid out for you to adapt, so you start from a proven shape and shape it to your story instead of facing an empty canvas.</p>
-            <p>From there the canvas keeps the logic of the story visible. Inside a chapter you lay out its scenes and connect them by how each one leads into the next, so the cause and effect of the plot stays in view as the story grows instead of getting buried in prose.</p>
+            <p>From there the canvas keeps the shape of the story visible. Inside a chapter you lay out its scenes in order, so the run of the plot stays in view as the story grows instead of getting buried in prose. The links between scenes used to carry labels: therefore, but, and. In practice they complicated the map more than they helped, so I took them out. If a scene turns on a "but," it can say so in its own words.</p>
+
+            <figure class="case-shot">
+                <img src="images/estoria/web-board.webp" width="1600" height="1000" alt="The Estoria story board, with eight chapter cards joined by lines in reading order. Chapter 3 has a green ribbon marked Stopped here." loading="lazy">
+                <figcaption>The sample story on the board. The ribbon marks where proofreading stopped.</figcaption>
+            </figure>
 
             <h2>Writing inside the map</h2>
-            <p>Planning a story in one app and writing it in another meant the plan went stale the moment I started drafting. Estoria now holds both. Every chapter has two faces: the story map, where its scenes and cast live, and the manuscript, where the prose goes. One button swaps between them without closing the chapter, so drafting and re-planning are a single click apart.</p>
-            <p>While you write, the chapter's beats sit in a rail down the left as a guide. They do not divide the page. Adding, deleting, or reordering a beat changes the map and leaves every word where it is, because seeing your beats while you draft never required them to own the paragraphs. Clicking a beat takes you to that scene on the map, which stays the one place scenes are edited.</p>
+            <p>Planning a story in one app and writing it in another meant the plan went stale the moment I started drafting. Estoria now holds both. Every chapter has two faces: the story map, where its scenes and cast live, and the manuscript, where the prose goes. Two tabs switch between them without closing the chapter, so drafting and re-planning are a single click apart.</p>
+            <p>While you write, the chapter's beats sit in a rail down the left as a guide, and the rail folds away when you want more room. They do not divide the page. Adding, deleting, or reordering a beat changes the map and leaves every word where it is, because seeing your beats while you draft never required them to own the paragraphs. Clicking a beat takes you to that scene on the map, which stays the one place scenes are edited.</p>
+
+            <figure class="case-shot">
+                <img src="images/estoria/web-manuscript.webp" width="1600" height="1000" alt="A chapter open for writing, with its three scenes in a rail on the left and the prose on the right." loading="lazy">
+                <figcaption>Writing a chapter with its beats alongside.</figcaption>
+            </figure>
+
+            <h2>Not everything is a novel</h2>
+            <p>Estoria started with novels, but a poem or a short story doesn't need a board full of chapters. A single piece opens straight onto its own page, with the same map and manuscript a chapter has. A short story can start from a structure template too, with each beat laid out as a scene.</p>
+            <p>Pieces can also be gathered into an anthology. At first, a collection turned everything into chapters: a poem was exported as "Chapter 1," and a story added beside it had stanzas instead of scenes. Now each piece stays what it is. Poems keep their line breaks, stories keep their scenes, and each one is exported under its own title.</p>
+            <p>Work changes shape, too. A story can grow into a book, a book can become a series or an anthology, and a book can fold back into a single piece. Each of those changes saves a copy first, so you can go back to what you had.</p>
+
+            <h2>From first draft to done</h2>
+            <p>A long draft raises plain questions. How far along is it, when might it be finished, and where did I stop? Pace, which began as its own calculator, now lives inside Estoria. It logs the words you write each day against your goal and estimates a finish date. Page counts sit beside the word counts, estimated for the format you choose, from a standard manuscript to a printed book.</p>
+            <p>Targets are only estimates, so Estoria doesn't decide when a draft is finished. You do. Marking it done pauses the daily count, shows how the drafting went, and turns on Proofread mode. From there, click the margin to mark where you stopped or to flag a passage to come back to. Open that chapter again and it takes you to the paragraph where you stopped.</p>
+
+            <h2>Your story, in your own Drive</h2>
+            <p>I wanted the same story on my laptop and my phone, without Estoria holding anyone's manuscript. So it syncs through the writer's own Google Drive. Connect once on each device and your work backs up in the background. Estoria can only see the files it made and the ones you pick for it.</p>
+            <p>The harder part was what to do when a story changes in two places. The rule I set was that sync should never quietly overwrite someone's work. When both copies have changed, Estoria shows you what differs and lets you keep one or combine them part by part.</p>
 
             <h2>What it does</h2>
             <ul>
                 <li><strong>Infinite story board.</strong> Chapters are cards you pan, zoom, drag, and auto-arrange. Switch between a free-form map and a timeline view with act bands, so you can work on shape or on sequence depending on what you need.</li>
-                <li><strong>Scene-level mapping.</strong> Open any chapter into its own canvas and lay out its beats, connecting each scene to the next so the flow of the story stays clear instead of living in your head.</li>
+                <li><strong>Scene-level mapping.</strong> Open any chapter into its own canvas and lay out its beats in order, so the flow of the story stays clear instead of living in your head.</li>
                 <li><strong>Characters and worldbuilding.</strong> Keep rich reference records for the people and places in your story, and link each one into the chapters where it appears, so the cast and the world are never more than a click away.</li>
+                <li><strong>Character relationships.</strong> Record how two characters are connected, including how each one sees the other, then see the cast as a chart you can arrange yourself.</li>
                 <li><strong>Timelines and series planning.</strong> Lay a book out in reading order on the timeline, or zoom out above a single book to plan a whole multi-book series, with its own map, timeline, and connections between books.</li>
                 <li><strong>Write the manuscript in place.</strong> Each chapter opens into a writing pane with its beats in a rail beside it. Word counts come from what you have actually written and show against a target on the board, so progress stays visible without leaving the map.</li>
                 <li><strong>Read the whole book.</strong> The timeline switches from scenes to prose, so you can read straight through in reading order and print a typeset copy from the browser.</li>
-                <li><strong>Export for people.</strong> The manuscript exports as a standard-format .docx, the shape agents and beta readers expect, with a title page, double spacing, and a running header. Plain .md and .txt are there too, and the map still exports as Obsidian-ready markdown.</li>
+                <li><strong>Export for people.</strong> The manuscript exports as a standard-format .docx, the shape agents and beta readers expect, with a title page, double spacing, and a running header. Choose a printed book size and the file follows that instead. Plain .md and .txt are there too, and the story map exports as markdown.</li>
                 <li><strong>Draft versions.</strong> Each book carries named versions, and a version forks the whole board, prose included. Forking asks whether to bring the writing along, and a chapter can pull its text back from another version when you want it.</li>
                 <li><strong>Structure templates.</strong> Start from skeletons drawn from well-known story-structure methods, or from a single blank chapter when you would rather build it yourself.</li>
-                <li><strong>Bring in an existing draft.</strong> Already have a manuscript in Word, Google Docs, or scattered notes? Copy Estoria's prompt into ChatGPT, Claude, or Gemini along with your draft, and it returns a file Estoria reads straight into a new project, with chapters, scenes, characters, and the world all in place.</li>
+                <li><strong>Bring in an existing draft.</strong> Already have a manuscript in Word, Google Docs, or scattered notes? Copy Estoria's prompt into ChatGPT, Claude, or Gemini along with your draft, and it returns a file Estoria reads straight into a new project, with chapters, scenes, characters, and the world all in place, and the prose too if you want it.</li>
+                <li><strong>Background scenes.</strong> Write over a quiet animated scene, such as rain, snow, or a starry night, or keep the plain paper look. The theme can switch between light and dark by the clock.</li>
             </ul>
 
+            <figure class="case-shot">
+                <img src="images/estoria/web-relationships.webp" width="1600" height="1000" alt="A chart of four characters joined by labeled lines, such as former mentor, shipmates and old debt." loading="lazy">
+                <figcaption>How the characters are connected.</figcaption>
+            </figure>
+
+            <figure class="case-shot">
+                <img src="images/estoria/web-starry-night.webp" width="1600" height="1000" alt="The same story board in the dark theme, with faint stars drifting behind the chapter cards." loading="lazy">
+                <figcaption>The board in the dark theme, with the Starry night scene.</figcaption>
+            </figure>
+
             <h2>How it's built</h2>
-            <p>Estoria is local-first by design. Everything autosaves to your browser as you work, and you can save a project to a file at any time. There is no account and no backend to sign up for, which keeps the tool fast and keeps your manuscript yours. Chapter prose is stored separately from the rest of the project, so a book can grow to novel length without slowing the board down. The whole thing is built so a cloud sync layer could be added later without changing how the planning works today.</p>
+            <p>Estoria is local-first by design. Everything autosaves to your browser as you work, and you can save a project to a file at any time. There is no Estoria account to sign up for, and Google Drive is optional. If you connect it, a small sign-in helper keeps you connected, but your browser talks to Drive directly, so your manuscript never passes through it. Chapter prose is stored separately from the rest of the project, so a book can grow to novel length without slowing the board down. Estoria also installs as an app and opens without a connection.</p>
             <p>Built with Vite, React, TypeScript, Zustand, and Tailwind.</p>
         </section>
 
@@ -115,7 +149,7 @@
             <h2>Estoria on your phone</h2>
             <p>Nobody plots a trilogy on a phone. But ideas do turn up away from the desk, so the Android app is for that moment: read through the timeline, fix a chapter, get a scene down before it's gone.</p>
             <p>That made it mostly a question of what to leave out. I had the story board working on the phone and took it out, because a list in reading order suits a small screen better. Templates and importing a draft were meant to stay on the desktop, and came back when they turned out to be cheap to bring over.</p>
-            <p>One rule wasn't up for debate. A story edited on the phone has to open on the web with everything intact, including the parts the phone doesn't show. You can move it between the two through Google Drive or a file.</p>
+            <p>One rule wasn't up for debate. A story edited on the phone has to open on the web with everything intact, including the parts the phone doesn't show, like the relationship chart. You can move it between the two through Google Drive or a file.</p>
             <p>It's a native app, in internal testing on Google Play.</p>
 
             <div class="phone-shots">
@@ -138,16 +172,16 @@
 
         <!-- CTA -->
         <section class="embed-section">
-            <span class="section-label">Live Demo</span>
-            <h2>Try it yourself</h2>
-            <p>The prototype is live and interactive. Drop chapters on the board, open one to map its scenes or write in it, browse the structure templates, or load the sample novel to see a full story already mapped out.</p>
+            <span class="section-label">Web App</span>
+            <h2>Try Estoria on the web</h2>
+            <p>The web app is live, and it opens in your browser with nothing to install. Drop chapters on the board, open one to map its scenes or write in it, browse the structure templates, or load the sample novel to see a full story already mapped out.</p>
             <a href="/estoria/" target="_blank" class="btn">
                 <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                     <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
                     <polyline points="15 3 21 3 21 9"></polyline>
                     <line x1="10" y1="14" x2="21" y2="3"></line>
                 </svg>
-                Open app
+                Open web app
             </a>
         </section>
 
